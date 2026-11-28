@@ -2645,11 +2645,11 @@
    "title": "推荐个梯子吧，自己买了好几个，一到晚上连油管都打不开 太拉了，打算预算可以加一点"
   },
   "https://huggingface.co/spaces/huggingfaceswarms/pybot": {
-   "date": "2026-11-21",
+   "date": "2026-11-28",
    "title": "HuggingFaceSwarms/PyBot"
   },
   "title:huggingfaceswarms/pybot": {
-   "date": "2026-11-21",
+   "date": "2026-11-28",
    "title": "HuggingFaceSwarms/PyBot"
   },
   "https://huggingface.co/spaces/hugging-apps/clairic": {
@@ -4771,6 +4771,182 @@
   "title:别再死背八股了：读完spring7.0.8源码，我学会了\"改\"框架": {
    "date": "2026-11-28",
    "title": "别再死背八股了：读完 Spring 7.0.8 源码，我学会了\"改\"框架"
+  },
+  "https://juejin.cn/post/7711928081222271016": {
+   "date": "2026-11-28",
+   "title": "华为前端项目实操搭建指南｜从空白文件夹到可运行后台"
+  },
+  "title:华为前端项目实操搭建指南｜从空白文件夹到可运行后台": {
+   "date": "2026-11-28",
+   "title": "华为前端项目实操搭建指南｜从空白文件夹到可运行后台"
+  },
+  "https://www.v2ex.com/t/1260571": {
+   "date": "2026-11-28",
+   "title": "Antigravity 被封号了"
+  },
+  "title:antigravity被封号了": {
+   "date": "2026-11-28",
+   "title": "Antigravity 被封号了"
+  },
+  "https://www.v2ex.com/t/1260504": {
+   "date": "2026-11-28",
+   "title": "各位还会买 JetBrains 全家桶吗"
+  },
+  "title:各位还会买jetbrains全家桶吗": {
+   "date": "2026-11-28",
+   "title": "各位还会买 JetBrains 全家桶吗"
+  },
+  "https://www.v2ex.com/t/1260509": {
+   "date": "2026-11-28",
+   "title": "用闪极充电头充电导致 MacBook Pro 损坏"
+  },
+  "title:用闪极充电头充电导致macbookpro损坏": {
+   "date": "2026-11-28",
+   "title": "用闪极充电头充电导致 MacBook Pro 损坏"
+  },
+  "https://www.v2ex.com/t/1260584": {
+   "date": "2026-11-28",
+   "title": "指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法"
+  },
+  "title:指纹浏览器这个词是什么时候开始出现的?好奇怪的叫法": {
+   "date": "2026-11-28",
+   "title": "指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法"
+  },
+  "https://www.v2ex.com/t/1260547": {
+   "date": "2026-11-28",
+   "title": "作为一名普通程序员，好像看不到未来了"
+  },
+  "title:作为一名普通程序员，好像看不到未来了": {
+   "date": "2026-11-28",
+   "title": "作为一名普通程序员，好像看不到未来了"
+  },
+  "https://www.v2ex.com/t/1260623": {
+   "date": "2026-11-28",
+   "title": "买了 gemini pro 年会员，我后悔了。"
+  },
+  "title:买了geminipro年会员，我后悔了。": {
+   "date": "2026-11-28",
+   "title": "买了 gemini pro 年会员，我后悔了。"
+  },
+  "https://juejin.cn/post/7712561672913453083": {
+   "date": "2026-11-28",
+   "title": "Jetpack Compose 1.13.0 来了：大量 API 弃用，表单代码要重构"
+  },
+  "title:jetpackcompose1.13.0来了：大量api弃用，表单代码要重构": {
+   "date": "2026-11-28",
+   "title": "Jetpack Compose 1.13.0 来了：大量 API 弃用，表单代码要重构"
+  },
+  "https://juejin.cn/post/7712284408648450083": {
+   "date": "2026-11-28",
+   "title": "需求做完了，经验归零了：Agent 真正缺的是第二条闭环"
+  },
+  "title:需求做完了，经验归零了：agent真正缺的是第二条闭环": {
+   "date": "2026-11-28",
+   "title": "需求做完了，经验归零了：Agent 真正缺的是第二条闭环"
+  },
+  "https://juejin.cn/post/7712284742662078490": {
+   "date": "2026-11-28",
+   "title": "Agent 上下文管理与可观测性设计"
+  },
+  "title:agent上下文管理与可观测性设计": {
+   "date": "2026-11-28",
+   "title": "Agent 上下文管理与可观测性设计"
+  },
+  "https://juejin.cn/post/7712535963520892938": {
+   "date": "2026-11-28",
+   "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活"
+  },
+  "title:agent没有魔法，只有一个循环：自己写了个deepseek编码助手，拆开讲清它怎么干活": {
+   "date": "2026-11-28",
+   "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活"
+  },
+  "https://juejin.cn/post/7712535963541012490": {
+   "date": "2026-11-28",
+   "title": "现代 Android 屏幕适配完全指南"
+  },
+  "title:现代android屏幕适配完全指南": {
+   "date": "2026-11-28",
+   "title": "现代 Android 屏幕适配完全指南"
+  },
+  "https://juejin.cn/post/7712284408648777763": {
+   "date": "2026-11-28",
+   "title": "搜“张三”把备注也带出来了？不用加高级筛选，如何让一个搜索框实现「选项直达」！"
+  },
+  "title:搜“张三”把备注也带出来了？不用加高级筛选，如何让一个搜索框实现「选项直达」！": {
+   "date": "2026-11-28",
+   "title": "搜“张三”把备注也带出来了？不用加高级筛选，如何让一个搜索框实现「选项直达」！"
+  },
+  "https://juejin.cn/post/7712226784423608361": {
+   "date": "2026-11-28",
+   "title": "注释掉的接口为什么还能访问？没有 Git 也能证明改动有没有进产物"
+  },
+  "title:注释掉的接口为什么还能访问？没有git也能证明改动有没有进产物": {
+   "date": "2026-11-28",
+   "title": "注释掉的接口为什么还能访问？没有 Git 也能证明改动有没有进产物"
+  },
+  "https://juejin.cn/post/7712535963519533066": {
+   "date": "2026-11-28",
+   "title": "视频生成成本降到 0.5 元一秒，MAGI-2 这次动了谁的蛋糕？"
+  },
+  "title:视频生成成本降到0.5元一秒，magi-2这次动了谁的蛋糕？": {
+   "date": "2026-11-28",
+   "title": "视频生成成本降到 0.5 元一秒，MAGI-2 这次动了谁的蛋糕？"
+  },
+  "https://juejin.cn/post/7712514434610446387": {
+   "date": "2026-11-28",
+   "title": "2026 流程图与架构图工具选型对比：draw.io、ProcessOn、Mermaid、Excalidraw、Archify 分别适合谁？"
+  },
+  "title:2026流程图与架构图工具选型对比：draw.io、processon、mermaid、excalidraw、archify分别适合谁？": {
+   "date": "2026-11-28",
+   "title": "2026 流程图与架构图工具选型对比：draw.io、ProcessOn、Mermaid、Excalidraw、Archify 分别适合谁？"
+  },
+  "https://juejin.cn/post/7712450008260493347": {
+   "date": "2026-11-28",
+   "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次"
+  },
+  "title:周涨星3,229的ffmpeg-skill实测：4模型装与不装各跑96次": {
+   "date": "2026-11-28",
+   "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次"
+  },
+  "https://juejin.cn/post/7712409453094256682": {
+   "date": "2026-11-28",
+   "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？"
+  },
+  "title:springai2.0ga深度复盘：java后端做ai的分水岭，到底画在哪？": {
+   "date": "2026-11-28",
+   "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？"
+  },
+  "https://juejin.cn/post/7712373269949841408": {
+   "date": "2026-11-28",
+   "title": "CopyCraft 字帖工坊：React + Electron 做一个全平台本地字帖生成器"
+  },
+  "title:copycraft字帖工坊：react+electron做一个全平台本地字帖生成器": {
+   "date": "2026-11-28",
+   "title": "CopyCraft 字帖工坊：React + Electron 做一个全平台本地字帖生成器"
+  },
+  "https://juejin.cn/post/7712359514977255465": {
+   "date": "2026-11-28",
+   "title": "Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）"
+  },
+  "title:cloudflare推出searchforagents：一键给网站加上面向智能体的搜索接口（全文转译+评论）": {
+   "date": "2026-11-28",
+   "title": "Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）"
+  },
+  "https://juejin.cn/post/7712226784424263721": {
+   "date": "2026-11-28",
+   "title": "Computer Use与Browser Use：揭秘Agent如何操作电脑和浏览器｜得物技术"
+  },
+  "title:computeruse与browseruse：揭秘agent如何操作电脑和浏览器｜得物技术": {
+   "date": "2026-11-28",
+   "title": "Computer Use与Browser Use：揭秘Agent如何操作电脑和浏览器｜得物技术"
+  },
+  "https://juejin.cn/post/7711973555849625641": {
+   "date": "2026-11-28",
+   "title": "我扫了 30 个 AGENTS.md：真正的问题不是没人写，是没接线"
+  },
+  "title:我扫了30个agents.md：真正的问题不是没人写，是没接线": {
+   "date": "2026-11-28",
+   "title": "我扫了 30 个 AGENTS.md：真正的问题不是没人写，是没接线"
   }
  }
 }
