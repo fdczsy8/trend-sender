@@ -5087,6 +5087,158 @@
   "title:后台内存827mb，我一行业务逻辑都没改就砍到100mb": {
    "date": "2026-11-29",
    "title": "后台内存 827MB，我一行业务逻辑都没改就砍到 100MB"
+  },
+  "https://huggingface.co/ai-sage/gigachat4-708b-a41b": {
+   "date": "2026-11-29",
+   "title": "ai-sage/GigaChat4-708B-A41B"
+  },
+  "title:ai-sage/gigachat4-708b-a41b": {
+   "date": "2026-11-29",
+   "title": "ai-sage/GigaChat4-708B-A41B"
+  },
+  "https://www.v2ex.com/t/1260668": {
+   "date": "2026-11-29",
+   "title": "Remote Buddy 现在功能变得越来越完善了"
+  },
+  "title:remotebuddy现在功能变得越来越完善了": {
+   "date": "2026-11-29",
+   "title": "Remote Buddy 现在功能变得越来越完善了"
+  },
+  "https://www.v2ex.com/t/1260687": {
+   "date": "2026-11-29",
+   "title": "Claude 付完款就弹 kyc～"
+  },
+  "title:claude付完款就弹kyc～": {
+   "date": "2026-11-29",
+   "title": "Claude 付完款就弹 kyc～"
+  },
+  "https://www.v2ex.com/t/1260701": {
+   "date": "2026-11-29",
+   "title": "mac 有必要更新系统吗"
+  },
+  "title:mac有必要更新系统吗": {
+   "date": "2026-11-29",
+   "title": "mac 有必要更新系统吗"
+  },
+  "https://www.v2ex.com/t/1260719": {
+   "date": "2026-11-29",
+   "title": "想知道现在大学软件工程专业还教编程吗"
+  },
+  "title:想知道现在大学软件工程专业还教编程吗": {
+   "date": "2026-11-29",
+   "title": "想知道现在大学软件工程专业还教编程吗"
+  },
+  "https://www.v2ex.com/t/1260688": {
+   "date": "2026-11-29",
+   "title": "现在买年费 google ai pro 值吗？"
+  },
+  "title:现在买年费googleaipro值吗？": {
+   "date": "2026-11-29",
+   "title": "现在买年费 google ai pro 值吗？"
+  },
+  "https://www.v2ex.com/t/1260689": {
+   "date": "2026-11-29",
+   "title": "我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累"
+  },
+  "title:我用agy和codexcli,我如何一个问题让他们两个来回讨论?现在是来回paste好累": {
+   "date": "2026-11-29",
+   "title": "我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累"
+  },
+  "https://www.v2ex.com/t/1260691": {
+   "date": "2026-11-29",
+   "title": "折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看"
+  },
+  "title:折腾了半天jellyfin动漫刮削，发现我要看的动漫直接b站就能搜到，而且还不用会员直接就能看": {
+   "date": "2026-11-29",
+   "title": "折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看"
+  },
+  "https://juejin.cn/post/7713099100862382090": {
+   "date": "2026-11-29",
+   "title": "Main-safe、非阻塞与结构化并发，才是协程架构的核心"
+  },
+  "title:main-safe、非阻塞与结构化并发，才是协程架构的核心": {
+   "date": "2026-11-29",
+   "title": "Main-safe、非阻塞与结构化并发，才是协程架构的核心"
+  },
+  "https://juejin.cn/post/7712438711713136674": {
+   "date": "2026-11-29",
+   "title": "Nginx 可观测性与工程化：指标、告警与发布回滚演练"
+  },
+  "title:nginx可观测性与工程化：指标、告警与发布回滚演练": {
+   "date": "2026-11-29",
+   "title": "Nginx 可观测性与工程化：指标、告警与发布回滚演练"
+  },
+  "https://juejin.cn/post/7712373269950185472": {
+   "date": "2026-11-29",
+   "title": "我给 MCP 工具加了删除确认，用户点了拒绝，数据还是删了"
+  },
+  "title:我给mcp工具加了删除确认，用户点了拒绝，数据还是删了": {
+   "date": "2026-11-29",
+   "title": "我给 MCP 工具加了删除确认，用户点了拒绝，数据还是删了"
+  },
+  "https://juejin.cn/post/7712366780577480754": {
+   "date": "2026-11-29",
+   "title": "重大变更！Android 将废弃WRITE_CONTACTS权限，通讯录写入全面改方案"
+  },
+  "title:重大变更！android将废弃write_contacts权限，通讯录写入全面改方案": {
+   "date": "2026-11-29",
+   "title": "重大变更！Android 将废弃WRITE_CONTACTS权限，通讯录写入全面改方案"
+  },
+  "https://juejin.cn/post/7712334617722765355": {
+   "date": "2026-11-29",
+   "title": "Claude Code 实验性 Code Mode 实测：号称最高省 77%，我跑了六轮真实账单省了 13%"
+  },
+  "title:claudecode实验性codemode实测：号称最高省77%，我跑了六轮真实账单省了13%": {
+   "date": "2026-11-29",
+   "title": "Claude Code 实验性 Code Mode 实测：号称最高省 77%，我跑了六轮真实账单省了 13%"
+  },
+  "https://juejin.cn/post/7713184448233160744": {
+   "date": "2026-11-29",
+   "title": "让 Agent 别猜：一条禁止手写 SQL 的红线，撑起 23 万次可信取数"
+  },
+  "title:让agent别猜：一条禁止手写sql的红线，撑起23万次可信取数": {
+   "date": "2026-11-29",
+   "title": "让 Agent 别猜：一条禁止手写 SQL 的红线，撑起 23 万次可信取数"
+  },
+  "https://juejin.cn/post/7713045907343818778": {
+   "date": "2026-11-29",
+   "title": "一款运行在 （DSH）DeepSeek Harness 中的定时下班提醒插件--下班铃"
+  },
+  "title:一款运行在（dsh）deepseekharness中的定时下班提醒插件--下班铃": {
+   "date": "2026-11-29",
+   "title": "一款运行在 （DSH）DeepSeek Harness 中的定时下班提醒插件--下班铃"
+  },
+  "https://juejin.cn/post/7712980904230633507": {
+   "date": "2026-11-29",
+   "title": "别再背参数了：Kafka、RocketMQ、RabbitMQ 的设计取舍与生产级避坑指南"
+  },
+  "title:别再背参数了：kafka、rocketmq、rabbitmq的设计取舍与生产级避坑指南": {
+   "date": "2026-11-29",
+   "title": "别再背参数了：Kafka、RocketMQ、RabbitMQ 的设计取舍与生产级避坑指南"
+  },
+  "https://juejin.cn/post/7712766568035418122": {
+   "date": "2026-11-29",
+   "title": "性能优化 - Vue.js 的懒加载的优化封装"
+  },
+  "title:性能优化-vue.js的懒加载的优化封装": {
+   "date": "2026-11-29",
+   "title": "性能优化 - Vue.js 的懒加载的优化封装"
+  },
+  "https://juejin.cn/post/7712411886142275622": {
+   "date": "2026-11-29",
+   "title": "通过 Rspack 源码学 Rust（七）：Copy 与 Clone，什么时候复制，什么时候移动"
+  },
+  "title:通过rspack源码学rust（七）：copy与clone，什么时候复制，什么时候移动": {
+   "date": "2026-11-29",
+   "title": "通过 Rspack 源码学 Rust（七）：Copy 与 Clone，什么时候复制，什么时候移动"
+  },
+  "https://juejin.cn/post/7712389445227380776": {
+   "date": "2026-11-29",
+   "title": "会背答案，不会修 Bug——一次 0.6B模型Java 微调复盘"
+  },
+  "title:会背答案，不会修bug——一次0.6b模型java微调复盘": {
+   "date": "2026-11-29",
+   "title": "会背答案，不会修 Bug——一次 0.6B模型Java 微调复盘"
   }
  }
 }
