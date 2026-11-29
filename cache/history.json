@@ -2845,11 +2845,11 @@
    "title": "前端样式-弹窗淡入淡出，为什么你的 `transition` 一直不生效"
   },
   "https://huggingface.co/atomicchat/inkling-2-mini-uncensored-gguf": {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
   },
   "title:atomicchat/inkling-2-mini-uncensored-gguf": {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
   },
   "https://www.v2ex.com/t/1258850": {
@@ -2997,11 +2997,11 @@
    "title": "尾言：关于前端工程架构设计的一些思考"
   },
   "https://huggingface.co/sulphurai/sulphur-3": {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "title": "SulphurAI/Sulphur-3"
   },
   "title:sulphurai/sulphur-3": {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "title": "SulphurAI/Sulphur-3"
   },
   "https://www.v2ex.com/t/1258889": {
@@ -3061,8 +3061,8 @@
    "title": "关于 Agy 无法将远程 Mac 作为开发宿主机，大家目前有优雅的解决方案吗？"
   },
   "https://gitee.com/hackloop/metaontic-video": {
-   "date": "2026-11-22",
-   "title": "中盛世通/metaontic-video"
+   "date": "2026-11-29",
+   "title": "搬砖协会/metaontic-video"
   },
   "title:中盛世通/metaontic-video": {
    "date": "2026-11-22",
@@ -4947,6 +4947,146 @@
   "title:我扫了30个agents.md：真正的问题不是没人写，是没接线": {
    "date": "2026-11-28",
    "title": "我扫了 30 个 AGENTS.md：真正的问题不是没人写，是没接线"
+  },
+  "https://huggingface.co/spaces/kandinskylab/kandinsky-imagesr-2.0-demo": {
+   "date": "2026-11-29",
+   "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo"
+  },
+  "title:kandinskylab/kandinsky-imagesr-2.0-demo": {
+   "date": "2026-11-29",
+   "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo"
+  },
+  "https://www.v2ex.com/t/1260659": {
+   "date": "2026-11-29",
+   "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版"
+  },
+  "title:我感觉免费的gemini蛮好用的么，为什么大家还要买收费版": {
+   "date": "2026-11-29",
+   "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版"
+  },
+  "https://www.v2ex.com/t/1260636": {
+   "date": "2026-11-29",
+   "title": "最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？"
+  },
+  "title:最近的codex是不是越来越容易失焦：没规划、丢上下文，越改越偏？": {
+   "date": "2026-11-29",
+   "title": "最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？"
+  },
+  "https://www.v2ex.com/t/1260684": {
+   "date": "2026-11-29",
+   "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......"
+  },
+  "title:claude现在封号封到杀红眼，但说实话真不怪它......": {
+   "date": "2026-11-29",
+   "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......"
+  },
+  "https://www.v2ex.com/t/1260648": {
+   "date": "2026-11-29",
+   "title": "几个月没关注，GPT 已经跟国模坐一桌了吗？"
+  },
+  "title:几个月没关注，gpt已经跟国模坐一桌了吗？": {
+   "date": "2026-11-29",
+   "title": "几个月没关注，GPT 已经跟国模坐一桌了吗？"
+  },
+  "https://www.v2ex.com/t/1260661": {
+   "date": "2026-11-29",
+   "title": "iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么"
+  },
+  "title:iphone上小火箭里的节点不可用，在win电脑端却可用，这是为什么": {
+   "date": "2026-11-29",
+   "title": "iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么"
+  },
+  "https://www.v2ex.com/t/1260566": {
+   "date": "2026-11-29",
+   "title": "nas 被入侵如何及时发现？"
+  },
+  "title:nas被入侵如何及时发现？": {
+   "date": "2026-11-29",
+   "title": "nas 被入侵如何及时发现？"
+  },
+  "title:搬砖协会/metaontic-video": {
+   "date": "2026-11-29",
+   "title": "搬砖协会/metaontic-video"
+  },
+  "https://juejin.cn/post/7712880724412891177": {
+   "date": "2026-11-29",
+   "title": "一个小小的颜色选择器，差点让我开发出一个组件库来"
+  },
+  "title:一个小小的颜色选择器，差点让我开发出一个组件库来": {
+   "date": "2026-11-29",
+   "title": "一个小小的颜色选择器，差点让我开发出一个组件库来"
+  },
+  "https://juejin.cn/post/7712880724412137513": {
+   "date": "2026-11-29",
+   "title": "Claude Code 团队是如何做代码审查的"
+  },
+  "title:claudecode团队是如何做代码审查的": {
+   "date": "2026-11-29",
+   "title": "Claude Code 团队是如何做代码审查的"
+  },
+  "https://juejin.cn/post/7712807993284640803": {
+   "date": "2026-11-29",
+   "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争"
+  },
+  "title:t3code用量、口碑与同类产品：开源agent控制台的头部之争": {
+   "date": "2026-11-29",
+   "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争"
+  },
+  "https://juejin.cn/post/7712732087627628579": {
+   "date": "2026-11-29",
+   "title": "用 RunningHub 搓了一个Loop Transformer视频，效果不输 Opus 5.5"
+  },
+  "title:用runninghub搓了一个looptransformer视频，效果不输opus5.5": {
+   "date": "2026-11-29",
+   "title": "用 RunningHub 搓了一个Loop Transformer视频，效果不输 Opus 5.5"
+  },
+  "https://juejin.cn/post/7712438844813934632": {
+   "date": "2026-11-29",
+   "title": "别再让 AI 直接改原件：副本 + diff + 恢复三步走"
+  },
+  "title:别再让ai直接改原件：副本+diff+恢复三步走": {
+   "date": "2026-11-29",
+   "title": "别再让 AI 直接改原件：副本 + diff + 恢复三步走"
+  },
+  "https://juejin.cn/post/7712284742661898266": {
+   "date": "2026-11-29",
+   "title": "别让写代码的同一个 Agent 自己做 Review：我做了个本地跨 Agent 交叉审查工具"
+  },
+  "title:别让写代码的同一个agent自己做review：我做了个本地跨agent交叉审查工具": {
+   "date": "2026-11-29",
+   "title": "别让写代码的同一个 Agent 自己做 Review：我做了个本地跨 Agent 交叉审查工具"
+  },
+  "https://juejin.cn/post/7712029276431056938": {
+   "date": "2026-11-29",
+   "title": "什么？我的官网最近流量异常增加？"
+  },
+  "title:什么？我的官网最近流量异常增加？": {
+   "date": "2026-11-29",
+   "title": "什么？我的官网最近流量异常增加？"
+  },
+  "https://juejin.cn/post/7712786049819377664": {
+   "date": "2026-11-29",
+   "title": "Agent Harness 也有 benchmark：评分榜与评测工作台现状"
+  },
+  "title:agentharness也有benchmark：评分榜与评测工作台现状": {
+   "date": "2026-11-29",
+   "title": "Agent Harness 也有 benchmark：评分榜与评测工作台现状"
+  },
+  "https://juejin.cn/post/7712765229256163379": {
+   "date": "2026-11-29",
+   "title": "性能优化 - 列表分页查询的优化"
+  },
+  "title:性能优化-列表分页查询的优化": {
+   "date": "2026-11-29",
+   "title": "性能优化 - 列表分页查询的优化"
+  },
+  "https://juejin.cn/post/7712693734223675419": {
+   "date": "2026-11-29",
+   "title": "后台内存 827MB，我一行业务逻辑都没改就砍到 100MB"
+  },
+  "title:后台内存827mb，我一行业务逻辑都没改就砍到100mb": {
+   "date": "2026-11-29",
+   "title": "后台内存 827MB，我一行业务逻辑都没改就砍到 100MB"
   }
  }
 }
