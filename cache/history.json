@@ -493,11 +493,11 @@
    "title": "Qwen/Qwen2.5-Omni-7B"
   },
   "https://www.modelscope.cn/models/qwen/qwen-image": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "Qwen/Qwen-Image"
   },
   "title:qwen/qwen-image": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "Qwen/Qwen-Image"
   },
   "https://huggingface.co/comfy-org/minimax-h3-image": {
@@ -1157,19 +1157,19 @@
    "title": "anran-world/Anranawsl"
   },
   "https://github.com/sglfree/freesky": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "sglfree/freesky"
   },
   "title:sglfree/freesky": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "sglfree/freesky"
   },
   "https://github.com/wenzhixin/bootstrap-table-examples": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "wenzhixin/bootstrap-table-examples"
   },
   "title:wenzhixin/bootstrap-table-examples": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "wenzhixin/bootstrap-table-examples"
   },
   "https://github.com/elementalsouls/claude-bughunter": {
@@ -1645,11 +1645,11 @@
    "title": "开源！我们用知识图谱重构了电子档案，AI 驱动全文智能关联"
   },
   "https://github.com/mustache/mustache.github.com": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "mustache/mustache.github.com"
   },
   "title:mustache/mustache.github.com": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "mustache/mustache.github.com"
   },
   "https://github.com/n8n-io/n8n": {
@@ -1693,11 +1693,11 @@
    "title": "jquery/jquery"
   },
   "https://github.com/hkuds/cli-anything": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "HKUDS/CLI-Anything"
   },
   "title:hkuds/cli-anything": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "HKUDS/CLI-Anything"
   },
   "https://github.com/appwrite/appwrite": {
@@ -1717,11 +1717,11 @@
    "title": "solidjs/solid"
   },
   "https://github.com/openvinotoolkit/openvino": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "openvinotoolkit/openvino"
   },
   "title:openvinotoolkit/openvino": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "openvinotoolkit/openvino"
   },
   "https://huggingface.co/tencent/hy4-flash": {
@@ -3741,11 +3741,11 @@
    "title": "用了三年微前端，我们终于把它拆成了单体应用"
   },
   "https://huggingface.co/prism-ml/ternary-bonsai-2.5-27b-gguf": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   "title:prism-ml/ternary-bonsai-2.5-27b-gguf": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   "https://www.v2ex.com/t/1259612": {
@@ -3773,11 +3773,11 @@
    "title": "大家怎么第一次面对亲人的离去？"
   },
   "https://huggingface.co/spaces/xyzanonimous5/qwen-image-2.1-studio": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "xyzanonimous5/Qwen-Image-2.1-Studio"
   },
   "title:xyzanonimous5/qwen-image-2.1-studio": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "xyzanonimous5/Qwen-Image-2.1-Studio"
   },
   "https://www.v2ex.com/t/1259605": {
@@ -3821,11 +3821,11 @@
    "title": "Gemini AI Pro 黑五优惠怎么获得？"
   },
   "https://gitee.com/withthesea/ai-diy-video": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "与山与海与风与人间/镜语 JingYu"
   },
   "title:与山与海与风与人间/镜语jingyu": {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "title": "与山与海与风与人间/镜语 JingYu"
   },
   "https://juejin.cn/post/7711270361384222760": {
@@ -5839,6 +5839,190 @@
   "title:android架构演进全解：从mvc、mvp、mvvm到mvi的原理、代码实战与得失权衡": {
    "date": "2026-12-01",
    "title": "Android 架构演进全解：从 MVC、MVP、MVVM 到 MVI 的原理、代码实战与得失权衡"
+  },
+  "https://www.v2ex.com/t/1261381": {
+   "date": "2026-12-02",
+   "title": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码"
+  },
+  "title:独立开发做了个nas播放器auraplayer，已正式上架，送20个终身码": {
+   "date": "2026-12-02",
+   "title": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码"
+  },
+  "https://www.v2ex.com/t/1261517": {
+   "date": "2026-12-02",
+   "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点"
+  },
+  "title:[送码]emby、nas视频播放器vidzerv1.2.2发布，送码活动持续到12月4日12点": {
+   "date": "2026-12-02",
+   "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点"
+  },
+  "https://juejin.cn/post/7714254240642646016": {
+   "date": "2026-12-02",
+   "title": "国内前端面试最离谱的现象：笔试题考手写 Promise.all"
+  },
+  "title:国内前端面试最离谱的现象：笔试题考手写promise.all": {
+   "date": "2026-12-02",
+   "title": "国内前端面试最离谱的现象：笔试题考手写 Promise.all"
+  },
+  "https://huggingface.co/amazon-fmr/ergo": {
+   "date": "2026-12-02",
+   "title": "Amazon-FMR/Ergo"
+  },
+  "title:amazon-fmr/ergo": {
+   "date": "2026-12-02",
+   "title": "Amazon-FMR/Ergo"
+  },
+  "https://huggingface.co/google/cellgemma-e4b": {
+   "date": "2026-12-02",
+   "title": "google/cellgemma-e4b"
+  },
+  "title:google/cellgemma-e4b": {
+   "date": "2026-12-02",
+   "title": "google/cellgemma-e4b"
+  },
+  "https://huggingface.co/sliderforthewin/looped-qwen3.8-27b": {
+   "date": "2026-12-02",
+   "title": "sliderforthewin/Looped-Qwen3.8-27B"
+  },
+  "title:sliderforthewin/looped-qwen3.8-27b": {
+   "date": "2026-12-02",
+   "title": "sliderforthewin/Looped-Qwen3.8-27B"
+  },
+  "https://www.v2ex.com/t/1261432": {
+   "date": "2026-12-02",
+   "title": "全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）"
+  },
+  "title:全开源的纯go渲染的轻量不弱的代码编辑器-huncrow，支持三端，毫秒级启动、低内存，lsp、git等均支持（评论回复随机抽50名回复用户送50$v2ex）": {
+   "date": "2026-12-02",
+   "title": "全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）"
+  },
+  "https://www.v2ex.com/t/1261435": {
+   "date": "2026-12-02",
+   "title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？"
+  },
+  "title:资产太分散每次都要翻好几个app，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？": {
+   "date": "2026-12-02",
+   "title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？"
+  },
+  "https://www.v2ex.com/t/1261465": {
+   "date": "2026-12-02",
+   "title": "AI 带来平权还是极权？"
+  },
+  "title:ai带来平权还是极权？": {
+   "date": "2026-12-02",
+   "title": "AI 带来平权还是极权？"
+  },
+  "https://gitee.com/qiantongtech/qmodel": {
+   "date": "2026-12-02",
+   "title": "千桐科技/qModel"
+  },
+  "title:千桐科技/qmodel": {
+   "date": "2026-12-02",
+   "title": "千桐科技/qModel"
+  },
+  "https://www.v2ex.com/t/1261485": {
+   "date": "2026-12-02",
+   "title": "国模要不是自己用 我差点就信了 Deepseek 能胜 grok??"
+  },
+  "title:国模要不是自己用我差点就信了deepseek能胜grok??": {
+   "date": "2026-12-02",
+   "title": "国模要不是自己用 我差点就信了 Deepseek 能胜 grok??"
+  },
+  "https://www.v2ex.com/t/1261398": {
+   "date": "2026-12-02",
+   "title": "想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？"
+  },
+  "title:想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？": {
+   "date": "2026-12-02",
+   "title": "想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？"
+  },
+  "https://www.v2ex.com/t/1261433": {
+   "date": "2026-12-02",
+   "title": "codex 额度要重置了"
+  },
+  "title:codex额度要重置了": {
+   "date": "2026-12-02",
+   "title": "codex 额度要重置了"
+  },
+  "https://www.v2ex.com/t/1261388": {
+   "date": "2026-12-02",
+   "title": "[杀疯了] GPTZZZ 中转站｜新用户福利，注册送 ¥8 站内体验额度，绝对的满血不降智｜长期稳定｜不掺水"
+  },
+  "title:[杀疯了]gptzzz中转站｜新用户福利，注册送¥8站内体验额度，绝对的满血不降智｜长期稳定｜不掺水": {
+   "date": "2026-12-02",
+   "title": "[杀疯了] GPTZZZ 中转站｜新用户福利，注册送 ¥8 站内体验额度，绝对的满血不降智｜长期稳定｜不掺水"
+  },
+  "https://juejin.cn/post/7714172871124238386": {
+   "date": "2026-12-02",
+   "title": "我已经退订了所有AI订阅"
+  },
+  "title:我已经退订了所有ai订阅": {
+   "date": "2026-12-02",
+   "title": "我已经退订了所有AI订阅"
+  },
+  "https://juejin.cn/post/7714182610776178728": {
+   "date": "2026-12-02",
+   "title": "一段 Kotlin 协程代码，藏着 5 个问题：你能发现几个？"
+  },
+  "title:一段kotlin协程代码，藏着5个问题：你能发现几个？": {
+   "date": "2026-12-02",
+   "title": "一段 Kotlin 协程代码，藏着 5 个问题：你能发现几个？"
+  },
+  "https://juejin.cn/post/7713980206722564139": {
+   "date": "2026-12-02",
+   "title": "11 月编程 Agent 排名：Arena 第一是 Claude，而另一张榜第一是 Gemini"
+  },
+  "title:11月编程agent排名：arena第一是claude，而另一张榜第一是gemini": {
+   "date": "2026-12-02",
+   "title": "11 月编程 Agent 排名：Arena 第一是 Claude，而另一张榜第一是 Gemini"
+  },
+  "https://juejin.cn/post/7713879164973662258": {
+   "date": "2026-12-02",
+   "title": "为什么我们很难做出和英伟达媲美的 AI 芯片？"
+  },
+  "title:为什么我们很难做出和英伟达媲美的ai芯片？": {
+   "date": "2026-12-02",
+   "title": "为什么我们很难做出和英伟达媲美的 AI 芯片？"
+  },
+  "https://juejin.cn/post/7713781224360575012": {
+   "date": "2026-12-02",
+   "title": "一句话，DSH 就把架构图画好了，还能接着手改"
+  },
+  "title:一句话，dsh就把架构图画好了，还能接着手改": {
+   "date": "2026-12-02",
+   "title": "一句话，DSH 就把架构图画好了，还能接着手改"
+  },
+  "https://juejin.cn/post/7713751446173777935": {
+   "date": "2026-12-02",
+   "title": "我测了 5 种关页上报，两种老写法一条都没发出去"
+  },
+  "title:我测了5种关页上报，两种老写法一条都没发出去": {
+   "date": "2026-12-02",
+   "title": "我测了 5 种关页上报，两种老写法一条都没发出去"
+  },
+  "https://juejin.cn/post/7714226668316803122": {
+   "date": "2026-12-02",
+   "title": "推荐一款手机自动化神器：phone-harness"
+  },
+  "title:推荐一款手机自动化神器：phone-harness": {
+   "date": "2026-12-02",
+   "title": "推荐一款手机自动化神器：phone-harness"
+  },
+  "https://juejin.cn/post/7713920207136571407": {
+   "date": "2026-12-02",
+   "title": "VTable Guild 3.0.0 发布，面向 Vue 3 的 ProTable 式业务表格"
+  },
+  "title:vtableguild3.0.0发布，面向vue3的protable式业务表格": {
+   "date": "2026-12-02",
+   "title": "VTable Guild 3.0.0 发布，面向 Vue 3 的 ProTable 式业务表格"
+  },
+  "https://juejin.cn/post/7714230426904166434": {
+   "date": "2026-12-02",
+   "title": "我的 Cursor 年费会员都还没到期，Cursor 怎么就先没了？原来是马斯克出手了..."
+  },
+  "title:我的cursor年费会员都还没到期，cursor怎么就先没了？原来是马斯克出手了...": {
+   "date": "2026-12-02",
+   "title": "我的 Cursor 年费会员都还没到期，Cursor 怎么就先没了？原来是马斯克出手了..."
   }
  }
 }
