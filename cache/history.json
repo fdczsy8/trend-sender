@@ -2229,11 +2229,11 @@
    "title": "不是，鸽们，你 6"
   },
   "https://huggingface.co/spaces/lakonik/pi-h3": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "Lakonik/pi-H3"
   },
   "title:lakonik/pi-h3": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "Lakonik/pi-H3"
   },
   "https://juejin.cn/post/7709679151842246697": {
@@ -2293,11 +2293,11 @@
    "title": "GitHub Actions 快速入门+场景实践案例"
   },
   "https://github.com/rootmytv/rootmytv.github.io": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "RootMyTV/RootMyTV.github.io"
   },
   "title:rootmytv/rootmytv.github.io": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "RootMyTV/RootMyTV.github.io"
   },
   "https://huggingface.co/spaces/agent-memory-leaderboard/leaderboard": {
@@ -4469,11 +4469,11 @@
    "title": "不会写代码，也能做微信小程序：WorkBuddy 上手教程"
   },
   "https://github.com/vasturiano/react-force-graph": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "vasturiano/react-force-graph"
   },
   "title:vasturiano/react-force-graph": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "vasturiano/react-force-graph"
   },
   "https://juejin.cn/post/7712564916964065299": {
@@ -4493,19 +4493,19 @@
    "title": "baidu/ERNIE-5.5-Flash-Preview"
   },
   "https://huggingface.co/ista-daslab/inkling-2-mini-gsq-rco-gguf": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   },
   "title:ista-daslab/inkling-2-mini-gsq-rco-gguf": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   },
   "https://huggingface.co/kandinskylab/kandinsky-imagesr-2.0": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0"
   },
   "title:kandinskylab/kandinsky-imagesr-2.0": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0"
   },
   "https://www.v2ex.com/t/1260288": {
@@ -4541,11 +4541,11 @@
    "title": "briaai/BRIA-RMBG-3.0"
   },
   "https://huggingface.co/spaces/dlouapre/looped-transformers": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "dlouapre/looped-transformers"
   },
   "title:dlouapre/looped-transformers": {
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "title": "dlouapre/looped-transformers"
   },
   "https://juejin.cn/post/7712365684928217139": {
@@ -6407,6 +6407,38 @@
   "title:anthropic和openai同时宣布：放慢下一代模型的训练": {
    "date": "2026-12-03",
    "title": "Anthropic 和 OpenAI 同时宣布：放慢下一代模型的训练"
+  },
+  "https://huggingface.co/openbmb/minicpm5-15b-a2.5b": {
+   "date": "2026-12-04",
+   "title": "openbmb/MiniCPM5-15B-A2.5B"
+  },
+  "title:openbmb/minicpm5-15b-a2.5b": {
+   "date": "2026-12-04",
+   "title": "openbmb/MiniCPM5-15B-A2.5B"
+  },
+  "https://juejin.cn/post/7715033963223334950": {
+   "date": "2026-12-04",
+   "title": "阿里又来一王炸，QBot 能组团干活了"
+  },
+  "title:阿里又来一王炸，qbot能组团干活了": {
+   "date": "2026-12-04",
+   "title": "阿里又来一王炸，QBot 能组团干活了"
+  },
+  "https://juejin.cn/post/7714720425897246756": {
+   "date": "2026-12-04",
+   "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动"
+  },
+  "title:别再用ai写计算逻辑了：你的页面卡死，连鼠标都点不动": {
+   "date": "2026-12-04",
+   "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动"
+  },
+  "https://juejin.cn/post/7714541774018854938": {
+   "date": "2026-12-04",
+   "title": "Flutter组件封装：聊天气包图片组件NChatBubble"
+  },
+  "title:flutter组件封装：聊天气包图片组件nchatbubble": {
+   "date": "2026-12-04",
+   "title": "Flutter组件封装：聊天气包图片组件NChatBubble"
   }
  }
 }
