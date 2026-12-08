@@ -1117,11 +1117,11 @@
    "title": "asatarin/testing-distributed-systems"
   },
   "https://github.com/eladnava/mailgen": {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "title": "eladnava/mailgen"
   },
   "title:eladnava/mailgen": {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "title": "eladnava/mailgen"
   },
   "https://github.com/antonmedv/textarea": {
@@ -8103,6 +8103,158 @@
   "title:把python3.14+fastapi+nuxt4压成164mb单包迁进dopameos：4个坑和一份真实体积账单": {
    "date": "2026-12-08",
    "title": "把 Python 3.14 + FastAPI + Nuxt 4 压成 164MB 单包迁进 Dopame OS：4 个坑和一份真实体积账单"
+  },
+  "https://github.com/nodejs/node": {
+   "date": "2026-12-08",
+   "title": "nodejs/node"
+  },
+  "title:nodejs/node": {
+   "date": "2026-12-08",
+   "title": "nodejs/node"
+  },
+  "https://github.com/ruvnet/ruflo": {
+   "date": "2026-12-08",
+   "title": "ruvnet/ruflo"
+  },
+  "title:ruvnet/ruflo": {
+   "date": "2026-12-08",
+   "title": "ruvnet/ruflo"
+  },
+  "https://github.com/rohitg00/ai-engineering-from-scratch": {
+   "date": "2026-12-08",
+   "title": "rohitg00/ai-engineering-from-scratch"
+  },
+  "title:rohitg00/ai-engineering-from-scratch": {
+   "date": "2026-12-08",
+   "title": "rohitg00/ai-engineering-from-scratch"
+  },
+  "https://github.com/elastic/elasticsearch": {
+   "date": "2026-12-08",
+   "title": "elastic/elasticsearch"
+  },
+  "title:elastic/elasticsearch": {
+   "date": "2026-12-08",
+   "title": "elastic/elasticsearch"
+  },
+  "https://github.com/prometheus/prometheus": {
+   "date": "2026-12-08",
+   "title": "prometheus/prometheus"
+  },
+  "title:prometheus/prometheus": {
+   "date": "2026-12-08",
+   "title": "prometheus/prometheus"
+  },
+  "https://github.com/prettier/prettier": {
+   "date": "2026-12-08",
+   "title": "prettier/prettier"
+  },
+  "title:prettier/prettier": {
+   "date": "2026-12-08",
+   "title": "prettier/prettier"
+  },
+  "https://github.com/goharbor/harbor": {
+   "date": "2026-12-08",
+   "title": "goharbor/harbor"
+  },
+  "title:goharbor/harbor": {
+   "date": "2026-12-08",
+   "title": "goharbor/harbor"
+  },
+  "https://github.com/grafana/loki": {
+   "date": "2026-12-08",
+   "title": "grafana/loki"
+  },
+  "title:grafana/loki": {
+   "date": "2026-12-08",
+   "title": "grafana/loki"
+  },
+  "https://github.com/rancher/rancher": {
+   "date": "2026-12-08",
+   "title": "rancher/rancher"
+  },
+  "title:rancher/rancher": {
+   "date": "2026-12-08",
+   "title": "rancher/rancher"
+  },
+  "https://github.com/zeux/meshoptimizer": {
+   "date": "2026-12-08",
+   "title": "zeux/meshoptimizer"
+  },
+  "title:zeux/meshoptimizer": {
+   "date": "2026-12-08",
+   "title": "zeux/meshoptimizer"
+  },
+  "https://huggingface.co/spaces/hf-asdqqq/wan2-2-i2v-v3": {
+   "date": "2026-12-08",
+   "title": "hf-Asdqqq/wan2-2-i2v-v3"
+  },
+  "title:hf-asdqqq/wan2-2-i2v-v3": {
+   "date": "2026-12-08",
+   "title": "hf-Asdqqq/wan2-2-i2v-v3"
+  },
+  "https://www.v2ex.com/t/1262950": {
+   "date": "2026-12-08",
+   "title": "iOS 上有什么好用的 V2EX 客户端啊"
+  },
+  "title:ios上有什么好用的v2ex客户端啊": {
+   "date": "2026-12-08",
+   "title": "iOS 上有什么好用的 V2EX 客户端啊"
+  },
+  "https://juejin.cn/post/7716749492294041634": {
+   "date": "2026-12-08",
+   "title": "程序员六大物种图鉴🤣"
+  },
+  "title:程序员六大物种图鉴🤣": {
+   "date": "2026-12-08",
+   "title": "程序员六大物种图鉴🤣"
+  },
+  "https://juejin.cn/post/7716606322779127842": {
+   "date": "2026-12-08",
+   "title": "设计和开发全流程打通！纯用AI我搓了一个跨端APP"
+  },
+  "title:设计和开发全流程打通！纯用ai我搓了一个跨端app": {
+   "date": "2026-12-08",
+   "title": "设计和开发全流程打通！纯用AI我搓了一个跨端APP"
+  },
+  "https://juejin.cn/post/7716590387704676367": {
+   "date": "2026-12-08",
+   "title": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。"
+  },
+  "title:又一个agent工作台火了！统一管理codex、deepseekharness，antigravity也能接入。": {
+   "date": "2026-12-08",
+   "title": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。"
+  },
+  "https://juejin.cn/post/7716512074034217014": {
+   "date": "2026-12-08",
+   "title": "30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战"
+  },
+  "title:30分钟跑通，生产环境别翻车：springai+deepseek全栈ai客服实战": {
+   "date": "2026-12-08",
+   "title": "30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战"
+  },
+  "https://juejin.cn/post/7716428168568258570": {
+   "date": "2026-12-08",
+   "title": "Obsidian 简直王炸，用完真回不去了"
+  },
+  "title:obsidian简直王炸，用完真回不去了": {
+   "date": "2026-12-08",
+   "title": "Obsidian 简直王炸，用完真回不去了"
+  },
+  "https://juejin.cn/post/7716352192995180563": {
+   "date": "2026-12-08",
+   "title": "中医的“左升右降”到底是什么？我用 Three.js 把它做成了一个可点击的 3D 网页"
+  },
+  "title:中医的“左升右降”到底是什么？我用three.js把它做成了一个可点击的3d网页": {
+   "date": "2026-12-08",
+   "title": "中医的“左升右降”到底是什么？我用 Three.js 把它做成了一个可点击的 3D 网页"
+  },
+  "https://juejin.cn/post/7715948353713520694": {
+   "date": "2026-12-08",
+   "title": "本地部署 Qwen4-35B：详细部署方案与 196K 上下文实测"
+  },
+  "title:本地部署qwen4-35b：详细部署方案与196k上下文实测": {
+   "date": "2026-12-08",
+   "title": "本地部署 Qwen4-35B：详细部署方案与 196K 上下文实测"
   }
  }
 }
