@@ -6793,11 +6793,11 @@
    "title": "BitterSecurity/Decepticon"
   },
   "https://huggingface.co/atomicchat/qwen4-35b-a3b-uncensored-gguf": {
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   "title:atomicchat/qwen4-35b-a3b-uncensored-gguf": {
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   "https://huggingface.co/spaces/ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing": {
@@ -7041,11 +7041,11 @@
    "title": "figma/mcp-server-guide"
   },
   "https://huggingface.co/orcarouter/qwen4-35b-a3b-abliterated-gguf": {
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
   },
   "title:orcarouter/qwen4-35b-a3b-abliterated-gguf": {
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
   },
   "https://www.v2ex.com/t/1262406": {
@@ -9239,6 +9239,182 @@
   "title:【ai炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的": {
    "date": "2026-12-11",
    "title": "【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的"
+  },
+  "https://www.v2ex.com/t/1264049": {
+   "date": "2026-12-12",
+   "title": "瘫坐！6.3 很好用！"
+  },
+  "title:瘫坐！6.3很好用！": {
+   "date": "2026-12-12",
+   "title": "瘫坐！6.3 很好用！"
+  },
+  "https://juejin.cn/post/7717217322613030946": {
+   "date": "2026-12-12",
+   "title": "开源了一个MIDI可视化工具 ChordVis，用前端技术让音乐看得见"
+  },
+  "title:开源了一个midi可视化工具chordvis，用前端技术让音乐看得见": {
+   "date": "2026-12-12",
+   "title": "开源了一个MIDI可视化工具 ChordVis，用前端技术让音乐看得见"
+  },
+  "https://juejin.cn/post/7717444886459875378": {
+   "date": "2026-12-12",
+   "title": "DeepSeek、智谱 AI 前端面试到底考什么？我把 8 个高频方向整理成了一张能力地图"
+  },
+  "title:deepseek、智谱ai前端面试到底考什么？我把8个高频方向整理成了一张能力地图": {
+   "date": "2026-12-12",
+   "title": "DeepSeek、智谱 AI 前端面试到底考什么？我把 8 个高频方向整理成了一张能力地图"
+  },
+  "https://huggingface.co/sc117/qwen4-35b-a3b-abliterated-ud-gguf": {
+   "date": "2026-12-12",
+   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+  },
+  "title:sc117/qwen4-35b-a3b-abliterated-ud-gguf": {
+   "date": "2026-12-12",
+   "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+  },
+  "https://www.v2ex.com/t/1263898": {
+   "date": "2026-12-12",
+   "title": "程序员大多炒股，这是为什么？因为有闲钱？单身，寂寞冷？"
+  },
+  "title:程序员大多炒股，这是为什么？因为有闲钱？单身，寂寞冷？": {
+   "date": "2026-12-12",
+   "title": "程序员大多炒股，这是为什么？因为有闲钱？单身，寂寞冷？"
+  },
+  "https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown": {
+   "date": "2026-12-12",
+   "title": "ukisai/swift-qwen4-35b-countdown"
+  },
+  "title:ukisai/swift-qwen4-35b-countdown": {
+   "date": "2026-12-12",
+   "title": "ukisai/swift-qwen4-35b-countdown"
+  },
+  "https://www.v2ex.com/t/1263915": {
+   "date": "2026-12-12",
+   "title": "最近可太傻逼了"
+  },
+  "title:最近可太傻逼了": {
+   "date": "2026-12-12",
+   "title": "最近可太傻逼了"
+  },
+  "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6": {
+   "date": "2026-12-12",
+   "title": "ideogram-ai/ideogram-4.6"
+  },
+  "title:ideogram-ai/ideogram-4.6": {
+   "date": "2026-12-12",
+   "title": "ideogram-ai/ideogram-4.6"
+  },
+  "https://www.v2ex.com/t/1263973": {
+   "date": "2026-12-12",
+   "title": "体制内降薪一半，还去吗？"
+  },
+  "title:体制内降薪一半，还去吗？": {
+   "date": "2026-12-12",
+   "title": "体制内降薪一半，还去吗？"
+  },
+  "https://www.v2ex.com/t/1264015": {
+   "date": "2026-12-12",
+   "title": "我也做了一个爆火的网站"
+  },
+  "title:我也做了一个爆火的网站": {
+   "date": "2026-12-12",
+   "title": "我也做了一个爆火的网站"
+  },
+  "https://www.v2ex.com/t/1263929": {
+   "date": "2026-12-12",
+   "title": "本站虽然是程序员论坛但程序员群体挺复杂的，很多时候都是鸡同鸭讲"
+  },
+  "title:本站虽然是程序员论坛但程序员群体挺复杂的，很多时候都是鸡同鸭讲": {
+   "date": "2026-12-12",
+   "title": "本站虽然是程序员论坛但程序员群体挺复杂的，很多时候都是鸡同鸭讲"
+  },
+  "https://www.v2ex.com/t/1263951": {
+   "date": "2026-12-12",
+   "title": "失业期间，大家都在干啥子尼？"
+  },
+  "title:失业期间，大家都在干啥子尼？": {
+   "date": "2026-12-12",
+   "title": "失业期间，大家都在干啥子尼？"
+  },
+  "https://www.v2ex.com/t/1263959": {
+   "date": "2026-12-12",
+   "title": "处于这个时间，2026 年末，还有必要学习一门新编程语言吗？"
+  },
+  "title:处于这个时间，2026年末，还有必要学习一门新编程语言吗？": {
+   "date": "2026-12-12",
+   "title": "处于这个时间，2026 年末，还有必要学习一门新编程语言吗？"
+  },
+  "https://www.v2ex.com/t/1263919": {
+   "date": "2026-12-12",
+   "title": "自从全量 Vibe Coding 后，机场的流量好像不够用了，有什么好的解决办法？"
+  },
+  "title:自从全量vibecoding后，机场的流量好像不够用了，有什么好的解决办法？": {
+   "date": "2026-12-12",
+   "title": "自从全量 Vibe Coding 后，机场的流量好像不够用了，有什么好的解决办法？"
+  },
+  "https://juejin.cn/post/7717589133097435190": {
+   "date": "2026-12-12",
+   "title": "AI 做出来的页面，为什么一眼就能看出来"
+  },
+  "title:ai做出来的页面，为什么一眼就能看出来": {
+   "date": "2026-12-12",
+   "title": "AI 做出来的页面，为什么一眼就能看出来"
+  },
+  "https://juejin.cn/post/7717852082158960650": {
+   "date": "2026-12-12",
+   "title": "今年重构最多的居然是模块化"
+  },
+  "title:今年重构最多的居然是模块化": {
+   "date": "2026-12-12",
+   "title": "今年重构最多的居然是模块化"
+  },
+  "https://juejin.cn/post/7717215278501314596": {
+   "date": "2026-12-12",
+   "title": "GitHub 上有人把苹果 123 篇设计指南做成了开源 UI 审查 Skill"
+  },
+  "title:github上有人把苹果123篇设计指南做成了开源ui审查skill": {
+   "date": "2026-12-12",
+   "title": "GitHub 上有人把苹果 123 篇设计指南做成了开源 UI 审查 Skill"
+  },
+  "https://juejin.cn/post/7717591823287992355": {
+   "date": "2026-12-12",
+   "title": "做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关"
+  },
+  "title:做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关": {
+   "date": "2026-12-12",
+   "title": "做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关"
+  },
+  "https://juejin.cn/post/7717202523475853312": {
+   "date": "2026-12-12",
+   "title": "视频明明是画面，为什么能用代码写出来？"
+  },
+  "title:视频明明是画面，为什么能用代码写出来？": {
+   "date": "2026-12-12",
+   "title": "视频明明是画面，为什么能用代码写出来？"
+  },
+  "https://juejin.cn/post/7717137027951001600": {
+   "date": "2026-12-12",
+   "title": "uni-app x 全能二维码组件，可自定义颜色和形状，Logo，设置纠错等级"
+  },
+  "title:uni-appx全能二维码组件，可自定义颜色和形状，logo，设置纠错等级": {
+   "date": "2026-12-12",
+   "title": "uni-app x 全能二维码组件，可自定义颜色和形状，Logo，设置纠错等级"
+  },
+  "https://juejin.cn/post/7717108055955013668": {
+   "date": "2026-12-12",
+   "title": "AI Native 实践：每天 150+ 个 Commit，HiFox 团队的 Agent 发版流水线"
+  },
+  "title:ainative实践：每天150+个commit，hifox团队的agent发版流水线": {
+   "date": "2026-12-12",
+   "title": "AI Native 实践：每天 150+ 个 Commit，HiFox 团队的 Agent 发版流水线"
+  },
+  "https://juejin.cn/post/7717213995717165098": {
+   "date": "2026-12-12",
+   "title": "DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇）"
+  },
+  "title:dsh+llmwiki个人知识库应用开发实战（三）——deepseekharness开发llmwiki应用插件（应用篇）": {
+   "date": "2026-12-12",
+   "title": "DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇）"
   }
  }
 }
