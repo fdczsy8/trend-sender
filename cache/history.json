@@ -4949,11 +4949,11 @@
    "title": "我扫了 30 个 AGENTS.md：真正的问题不是没人写，是没接线"
   },
   "https://huggingface.co/spaces/kandinskylab/kandinsky-imagesr-2.0-demo": {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo"
   },
   "title:kandinskylab/kandinsky-imagesr-2.0-demo": {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo"
   },
   "https://www.v2ex.com/t/1260659": {
@@ -7313,19 +7313,19 @@
    "title": "RinDig/icm-architect"
   },
   "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf": {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   "title:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf": {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   "https://huggingface.co/strata-engine/qwen4-35b-a3b-strata": {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "strata-engine/Qwen4-35B-A3B-Strata"
   },
   "title:strata-engine/qwen4-35b-a3b-strata": {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "title": "strata-engine/Qwen4-35B-A3B-Strata"
   },
   "https://huggingface.co/sliderforthewin/looped-qwen4-35b-a3b": {
@@ -9567,6 +9567,118 @@
   "title:建立ai自验证闭环：ccstophook、codexreview与agy本地验证循环实战": {
    "date": "2026-12-12",
    "title": "建立 AI 自验证闭环：CC Stop Hook、codex review 与 AGY 本地验证循环实战"
+  },
+  "https://www.v2ex.com/t/1264221": {
+   "date": "2026-12-13",
+   "title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。"
+  },
+  "title:我开发了一个实时换脸播放器app，内置浏览器换脸。送20个兑换码。先到先得。": {
+   "date": "2026-12-13",
+   "title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。"
+  },
+  "https://huggingface.co/ukisai/swift-qwen4-35b-a3b": {
+   "date": "2026-12-13",
+   "title": "ukisai/Swift-Qwen4-35B-A3B"
+  },
+  "title:ukisai/swift-qwen4-35b-a3b": {
+   "date": "2026-12-13",
+   "title": "ukisai/Swift-Qwen4-35B-A3B"
+  },
+  "https://www.v2ex.com/t/1264176": {
+   "date": "2026-12-13",
+   "title": "大陆如何入金到港卡损耗最小？"
+  },
+  "title:大陆如何入金到港卡损耗最小？": {
+   "date": "2026-12-13",
+   "title": "大陆如何入金到港卡损耗最小？"
+  },
+  "https://www.v2ex.com/t/1264143": {
+   "date": "2026-12-13",
+   "title": "突发！Gemini 更新支持地区名单，中国大陆赫然在列！"
+  },
+  "title:突发！gemini更新支持地区名单，中国大陆赫然在列！": {
+   "date": "2026-12-13",
+   "title": "突发！Gemini 更新支持地区名单，中国大陆赫然在列！"
+  },
+  "https://www.v2ex.com/t/1264093": {
+   "date": "2026-12-13",
+   "title": "怎么现在鸡场全是自研客户端了，发生了什么？这样不得养一个研发部门，成本更高吗？"
+  },
+  "title:怎么现在鸡场全是自研客户端了，发生了什么？这样不得养一个研发部门，成本更高吗？": {
+   "date": "2026-12-13",
+   "title": "怎么现在鸡场全是自研客户端了，发生了什么？这样不得养一个研发部门，成本更高吗？"
+  },
+  "https://www.v2ex.com/t/1264151": {
+   "date": "2026-12-13",
+   "title": "怎样发现那些冷门好用的 App 呢？"
+  },
+  "title:怎样发现那些冷门好用的app呢？": {
+   "date": "2026-12-13",
+   "title": "怎样发现那些冷门好用的 App 呢？"
+  },
+  "https://juejin.cn/post/7717938508913410083": {
+   "date": "2026-12-13",
+   "title": "我把炒股这件事，做成了一套系统"
+  },
+  "title:我把炒股这件事，做成了一套系统": {
+   "date": "2026-12-13",
+   "title": "我把炒股这件事，做成了一套系统"
+  },
+  "https://juejin.cn/post/7717966830875017266": {
+   "date": "2026-12-13",
+   "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！"
+  },
+  "title:为什么全网都在刷gpt-6.3astra？3倍额度、成本降九成，我拿codex实测了4场硬仗！": {
+   "date": "2026-12-13",
+   "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！"
+  },
+  "https://juejin.cn/post/7717186317901561891": {
+   "date": "2026-12-13",
+   "title": "从 wx.login 到 OSS 直传：用 Nest.js + uni-app 搭一个微信小程序实时骰子房🎲🎲🎲"
+  },
+  "title:从wx.login到oss直传：用nest.js+uni-app搭一个微信小程序实时骰子房🎲🎲🎲": {
+   "date": "2026-12-13",
+   "title": "从 wx.login 到 OSS 直传：用 Nest.js + uni-app 搭一个微信小程序实时骰子房🎲🎲🎲"
+  },
+  "https://juejin.cn/post/7718076392206483465": {
+   "date": "2026-12-13",
+   "title": "做完一个临时 HTML 页面发给同事看，怎么就这么难？我用 Cloudflare 撸了个自带加密和自动过期的分享工具"
+  },
+  "title:做完一个临时html页面发给同事看，怎么就这么难？我用cloudflare撸了个自带加密和自动过期的分享工具": {
+   "date": "2026-12-13",
+   "title": "做完一个临时 HTML 页面发给同事看，怎么就这么难？我用 Cloudflare 撸了个自带加密和自动过期的分享工具"
+  },
+  "https://juejin.cn/post/7717523443017760811": {
+   "date": "2026-12-13",
+   "title": "Spring AI Agent 深度解读：当 Agent 变成类型安全的图"
+  },
+  "title:springaiagent深度解读：当agent变成类型安全的图": {
+   "date": "2026-12-13",
+   "title": "Spring AI Agent 深度解读：当 Agent 变成类型安全的图"
+  },
+  "https://juejin.cn/post/7718207197440507913": {
+   "date": "2026-12-13",
+   "title": "Android 17 QPR2 解读，看下谷歌还有什么花活"
+  },
+  "title:android17qpr2解读，看下谷歌还有什么花活": {
+   "date": "2026-12-13",
+   "title": "Android 17 QPR2 解读，看下谷歌还有什么花活"
+  },
+  "https://juejin.cn/post/7717880615290716195": {
+   "date": "2026-12-13",
+   "title": "Facebook 为什么要弃用 Git？"
+  },
+  "title:facebook为什么要弃用git？": {
+   "date": "2026-12-13",
+   "title": "Facebook 为什么要弃用 Git？"
+  },
+  "https://juejin.cn/post/7717880494365818943": {
+   "date": "2026-12-13",
+   "title": "OpenAI 发布 GPT-6.3 As"
+  },
+  "title:openai发布gpt-6.3as": {
+   "date": "2026-12-13",
+   "title": "OpenAI 发布 GPT-6.3 As"
   }
  }
 }
