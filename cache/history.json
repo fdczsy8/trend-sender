@@ -1,11 +1,11 @@
 {
  "items": {
   "https://www.modelscope.cn/models/indexteam/indextts-2": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "IndexTeam/IndexTTS-2"
   },
   "title:indexteam/indextts-2": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "IndexTeam/IndexTTS-2"
   },
   "https://huggingface.co/zyphra/zonos3-mini": {
@@ -85,7 +85,7 @@
    "title": "Qwen/Qwen3.8-27B"
   },
   "title:qwen/qwen3.8-27b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3.8-27B"
   },
   "https://github.com/ag-ui-protocol/ag-ui": {
@@ -105,11 +105,11 @@
    "title": "backnotprop/plannotator"
   },
   "https://huggingface.co/lightricks/ltx-2.5": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Lightricks/LTX-2.5"
   },
   "title:lightricks/ltx-2.5": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Lightricks/LTX-2.5"
   },
   "https://github.com/google-labs-code/stitch-skills": {
@@ -201,11 +201,11 @@
    "title": "NVIDIA/SkillEvaluator"
   },
   "https://www.modelscope.cn/models/tongyi-mai/z-image-turbo": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Tongyi-MAI/Z-Image-Turbo"
   },
   "title:tongyi-mai/z-image-turbo": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Tongyi-MAI/Z-Image-Turbo"
   },
   "https://huggingface.co/speridlabs/idol": {
@@ -217,11 +217,11 @@
    "title": "speridlabs/idol"
   },
   "https://www.modelscope.cn/models/minimax/minimax-h3": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "MiniMax/MiniMax-H3"
   },
   "title:minimax/minimax-h3": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "MiniMax/MiniMax-H3"
   },
   "https://huggingface.co/moonshotai/kimi-k3.1-pro": {
@@ -233,7 +233,7 @@
    "title": "moonshotai/Kimi-K3.1-Pro"
   },
   "https://www.modelscope.cn/models/qwen/qwen3.8-27b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3.8-27B"
   },
   "https://huggingface.co/spaces/kulkas2pintu/wan777": {
@@ -245,11 +245,11 @@
    "title": "kulkas2pintu/wan777"
   },
   "https://www.modelscope.cn/models/qwen/qwen3.8-flash-next": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3.8-Flash-Next"
   },
   "title:qwen/qwen3.8-flash-next": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3.8-Flash-Next"
   },
   "https://github.com/google-research/paper-orchestra": {
@@ -261,19 +261,19 @@
    "title": "google-research/paper-orchestra"
   },
   "https://www.modelscope.cn/models/qwen/qwen-image-2.1": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-2.1"
   },
   "title:qwen/qwen-image-2.1": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-2.1"
   },
   "https://www.modelscope.cn/models/deepseek-ai/deepseek-r1": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-R1"
   },
   "title:deepseek-ai/deepseek-r1": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-R1"
   },
   "https://huggingface.co/minimaxai/minimax-h3-image": {
@@ -281,31 +281,31 @@
    "title": "MiniMaxAI/MiniMax-H3-Image"
   },
   "title:minimaxai/minimax-h3-image": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "MiniMaxAI/minimax-h3-image"
   },
   "https://www.modelscope.cn/models/qwen/qwen3-coder-480b-a35b-instruct": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3-Coder-480B-A35B-Instruct"
   },
   "title:qwen/qwen3-coder-480b-a35b-instruct": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3-Coder-480B-A35B-Instruct"
   },
   "https://www.modelscope.cn/models/deepseek-ai/deepseek-v4.1-flash-1017": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   "title:deepseek-ai/deepseek-v4.1-flash-1017": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "hugging-apps/bfs-best-face-swap"
   },
   "title:hugging-apps/bfs-best-face-swap": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "hugging-apps/bfs-best-face-swap"
   },
   "https://huggingface.co/spaces/multimodalart/jev-decision-index": {
@@ -317,67 +317,67 @@
    "title": "multimodalart/jev-decision-index"
   },
   "https://www.modelscope.cn/models/zhipuai/chatglm3-6b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "ZhipuAI/chatglm3-6b"
   },
   "title:zhipuai/chatglm3-6b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "ZhipuAI/chatglm3-6b"
   },
   "https://www.modelscope.cn/models/qwen/qwen3.8-2.4t-a95b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3.8-2.4T-A95B"
   },
   "title:qwen/qwen3.8-2.4t-a95b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen3.8-2.4T-A95B"
   },
   "https://www.modelscope.cn/models/iic/cosyvoice2-0.5b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/CosyVoice2-0.5B"
   },
   "title:iic/cosyvoice2-0.5b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/CosyVoice2-0.5B"
   },
   "https://www.modelscope.cn/models/deepseek-ai/deepseek-v4.1-flash": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash"
   },
   "title:deepseek-ai/deepseek-v4.1-flash": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash"
   },
   "https://www.modelscope.cn/models/qwen/qwen-7b-chat": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-7B-Chat"
   },
   "title:qwen/qwen-7b-chat": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-7B-Chat"
   },
   "https://www.modelscope.cn/models/iic/sensevoicesmall": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/SenseVoiceSmall"
   },
   "title:iic/sensevoicesmall": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/SenseVoiceSmall"
   },
   "https://www.modelscope.cn/models/comfy-org/minimax-h3": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Comfy-Org/MiniMax-H3"
   },
   "title:comfy-org/minimax-h3": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Comfy-Org/MiniMax-H3"
   },
   "https://www.modelscope.cn/models/qwen/qwen-image-2512": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-2512"
   },
   "title:qwen/qwen-image-2512": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-2512"
   },
   "https://huggingface.co/spaces/huggingface/moe-blogpost": {
@@ -389,35 +389,35 @@
    "title": "huggingface/moe-blogpost"
   },
   "https://www.modelscope.cn/models/iic/text-to-video-synthesis": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/text-to-video-synthesis"
   },
   "title:iic/text-to-video-synthesis": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/text-to-video-synthesis"
   },
   "https://www.modelscope.cn/models/qwen/qwq-32b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/QwQ-32B"
   },
   "title:qwen/qwq-32b": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/QwQ-32B"
   },
   "https://www.modelscope.cn/models/mailand/majicflus_v1": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "MAILAND/majicflus_v1"
   },
   "title:mailand/majicflus_v1": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "MAILAND/majicflus_v1"
   },
   "https://www.modelscope.cn/models/qwen/qwen-image-edit-2511": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-Edit-2511"
   },
   "title:qwen/qwen-image-edit-2511": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-Edit-2511"
   },
   "https://huggingface.co/nousresearch/arete-27b": {
@@ -429,59 +429,59 @@
    "title": "NousResearch/Arete-27B"
   },
   "https://www.modelscope.cn/models/iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch"
   },
   "title:iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch"
   },
   "https://www.modelscope.cn/models/deepseek-ai/deepseek-v4-pro": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4-Pro"
   },
   "title:deepseek-ai/deepseek-v4-pro": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4-Pro"
   },
   "https://www.modelscope.cn/models/deepseek-ai/deepseek-v4-flash-0731": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4-Flash-0731"
   },
   "title:deepseek-ai/deepseek-v4-flash-0731": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "deepseek-ai/DeepSeek-V4-Flash-0731"
   },
   "https://www.modelscope.cn/models/iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-pytorch": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-pytorch"
   },
   "title:iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-pytorch": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-pytorch"
   },
   "https://www.modelscope.cn/models/tongyi-mai/z-image": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Tongyi-MAI/Z-Image"
   },
   "title:tongyi-mai/z-image": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Tongyi-MAI/Z-Image"
   },
   "https://www.modelscope.cn/models/qwen/qwen2.5-7b-instruct": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen2.5-7B-Instruct"
   },
   "title:qwen/qwen2.5-7b-instruct": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen2.5-7B-Instruct"
   },
   "https://www.modelscope.cn/models/krea/krea-2-turbo": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "krea/Krea-2-Turbo"
   },
   "title:krea/krea-2-turbo": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "krea/Krea-2-Turbo"
   },
   "https://www.modelscope.cn/models/qwen/qwen2.5-omni-7b": {
@@ -585,7 +585,7 @@
    "title": "其实我个人也是比较偏向于使用国模的，但问题是"
   },
   "https://huggingface.co/spaces/minimaxai/minimax-h3-image": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "MiniMaxAI/minimax-h3-image"
   },
   "https://gitee.com/qiantongtech/qontology": {
@@ -941,11 +941,11 @@
    "title": "AI Assistant被\"隐藏\"了？别慌，IDEA 2026.3 这波是换了个脑子"
   },
   "https://github.com/nova-video-player/aos-avp": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "nova-video-player/aos-AVP"
   },
   "title:nova-video-player/aos-avp": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "nova-video-player/aos-AVP"
   },
   "https://github.com/yvoronoy/awesome-english": {
@@ -965,19 +965,19 @@
    "title": "isjiamu/gzh-design-skill"
   },
   "https://github.com/kananinirav/aws-certified-cloud-practitioner-notes": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "kananinirav/AWS-Certified-Cloud-Practitioner-Notes"
   },
   "title:kananinirav/aws-certified-cloud-practitioner-notes": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "kananinirav/AWS-Certified-Cloud-Practitioner-Notes"
   },
   "https://github.com/github/choosealicense.com": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "github/choosealicense.com"
   },
   "title:github/choosealicense.com": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "github/choosealicense.com"
   },
   "https://github.com/hotheadhacker/awesome-selfhost-docker": {
@@ -989,19 +989,19 @@
    "title": "hotheadhacker/awesome-selfhost-docker"
   },
   "https://github.com/mergisi/awesome-openclaw-agents": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "mergisi/awesome-openclaw-agents"
   },
   "title:mergisi/awesome-openclaw-agents": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "mergisi/awesome-openclaw-agents"
   },
   "https://github.com/xz/new.css": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "xz/new.css"
   },
   "title:xz/new.css": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "xz/new.css"
   },
   "https://github.com/byted-technologies/.github": {
@@ -1013,11 +1013,11 @@
    "title": "byted-technologies/.github"
   },
   "https://github.com/hendricius/pizza-dough": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "hendricius/pizza-dough"
   },
   "title:hendricius/pizza-dough": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "hendricius/pizza-dough"
   },
   "https://github.com/dotnet-presentations/blazor-workshop": {
@@ -1037,11 +1037,11 @@
    "title": "tulios/json-viewer"
   },
   "https://github.com/029danio/fly": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "029danio/fly"
   },
   "title:029danio/fly": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "029danio/fly"
   },
   "https://github.com/vitalets/github-trending-repos": {
@@ -1053,19 +1053,19 @@
    "title": "vitalets/github-trending-repos"
   },
   "https://github.com/awesome-mlss/awesome-mlss": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "awesome-mlss/awesome-mlss"
   },
   "title:awesome-mlss/awesome-mlss": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "awesome-mlss/awesome-mlss"
   },
   "https://github.com/cclank/lanshu-create-ai-presenter-video": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "cclank/lanshu-create-ai-presenter-video"
   },
   "title:cclank/lanshu-create-ai-presenter-video": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "cclank/lanshu-create-ai-presenter-video"
   },
   "https://github.com/cstate/cstate": {
@@ -1077,11 +1077,11 @@
    "title": "cstate/cstate"
   },
   "https://github.com/imsai-sh/zhuzhiliao": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "imsai-sh/zhuzhiliao"
   },
   "title:imsai-sh/zhuzhiliao": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "imsai-sh/zhuzhiliao"
   },
   "https://github.com/zero-to-mastery/resources": {
@@ -1093,35 +1093,35 @@
    "title": "zero-to-mastery/resources"
   },
   "https://github.com/sidex15/susfs4ksu-module": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "sidex15/susfs4ksu-module"
   },
   "title:sidex15/susfs4ksu-module": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "sidex15/susfs4ksu-module"
   },
   "https://github.com/poemmisty/cfdata-web": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "PoemMisty/CFData-WEB"
   },
   "title:poemmisty/cfdata-web": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "PoemMisty/CFData-WEB"
   },
   "https://github.com/asatarin/testing-distributed-systems": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "asatarin/testing-distributed-systems"
   },
   "title:asatarin/testing-distributed-systems": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "asatarin/testing-distributed-systems"
   },
   "https://github.com/eladnava/mailgen": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "eladnava/mailgen"
   },
   "title:eladnava/mailgen": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "eladnava/mailgen"
   },
   "https://github.com/antonmedv/textarea": {
@@ -1133,27 +1133,27 @@
    "title": "antonmedv/textarea"
   },
   "https://github.com/tesseract-ocr/tessdoc": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "tesseract-ocr/tessdoc"
   },
   "title:tesseract-ocr/tessdoc": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "tesseract-ocr/tessdoc"
   },
   "https://github.com/scotthmurray/d3-book": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "scotthmurray/d3-book"
   },
   "title:scotthmurray/d3-book": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "scotthmurray/d3-book"
   },
   "https://github.com/anran-world/anranawsl": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "anran-world/Anranawsl"
   },
   "title:anran-world/anranawsl": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "anran-world/Anranawsl"
   },
   "https://github.com/sglfree/freesky": {
@@ -3485,19 +3485,19 @@
    "title": "前端转全栈，要学会后端看项目的思维"
   },
   "https://www.modelscope.cn/models/qwen/qwen-image-2.1-turbo": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-2.1-Turbo"
   },
   "title:qwen/qwen-image-2.1-turbo": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Qwen/Qwen-Image-2.1-Turbo"
   },
   "https://gitee.com/le5le/meta2d.js": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "武汉乐吾乐科技有限责任公司/meta2d.js"
   },
   "title:武汉乐吾乐科技有限责任公司/meta2d.js": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "武汉乐吾乐科技有限责任公司/meta2d.js"
   },
   "https://huggingface.co/spaces/wank3r/minimax-h3": {
@@ -3565,11 +3565,11 @@
    "title": "体验到了被崩老头的快乐"
   },
   "https://gitee.com/luckypools/luck-report-server": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "LuckyPools/luck-report-server"
   },
   "title:luckypools/luck-report-server": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "LuckyPools/luck-report-server"
   },
   "https://www.v2ex.com/t/1259296": {
@@ -3653,11 +3653,11 @@
    "title": "llamaindex/OCRia-nano-1"
   },
   "https://gitee.com/nexuserp/nexus-erp": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Nexus/NexusERP"
   },
   "title:nexus/nexuserp": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "Nexus/NexusERP"
   },
   "https://www.v2ex.com/t/1259372": {
@@ -5465,11 +5465,11 @@
    "title": "【AI提效】UI自动化页面截图像成功了，业务结果却没有。到底该提缺陷，还是该骂脚本？"
   },
   "https://github.com/czjam/gjgjxweb": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "CzJam/gjgjxweb"
   },
   "title:czjam/gjgjxweb": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "CzJam/gjgjxweb"
   },
   "https://www.v2ex.com/t/1260936": {
@@ -5601,11 +5601,11 @@
    "title": "【Electron 实战】把桌面端空载内存从 500MB 压到 163MB：WebView 休眠与 esbuild 瘦身实录"
   },
   "https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "harness-hub/harness-leaderboard"
   },
   "title:harness-hub/harness-leaderboard": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "harness-hub/harness-leaderboard"
   },
   "https://huggingface.co/baidu/unlimited-svg": {
@@ -5613,7 +5613,7 @@
    "title": "baidu/Unlimited-SVG"
   },
   "title:baidu/unlimited-svg": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "baidu/Unlimited-SVG"
   },
   "https://huggingface.co/ibm-granite/granite-docling-v2-2b": {
@@ -7721,15 +7721,15 @@
    "title": "flectar/mail"
   },
   "https://huggingface.co/coherelabs/cohere-transcribe-2.0": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "CohereLabs/cohere-transcribe-2.0"
   },
   "title:coherelabs/cohere-transcribe-2.0": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "CohereLabs/cohere-transcribe-2.0"
   },
   "https://huggingface.co/spaces/baidu/unlimited-svg": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "baidu/Unlimited-SVG"
   },
   "https://www.v2ex.com/t/1262802": {
@@ -7781,15 +7781,15 @@
    "title": "大家有给孩子买安全座椅吗？求推荐？"
   },
   "https://huggingface.co/spaces/coherelabs/cohere-transcribe-2.0": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "CohereLabs/cohere-transcribe-2.0"
   },
   "https://gitee.com/youth996/youth-ui": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "YouTH996/youth-ui"
   },
   "title:youth996/youth-ui": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "YouTH996/youth-ui"
   },
   "https://juejin.cn/post/7716453038512472090": {
@@ -7897,11 +7897,11 @@
    "title": "WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流"
   },
   "https://github.com/qkqpttgf/onemanager-php": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "qkqpttgf/OneManager-php"
   },
   "title:qkqpttgf/onemanager-php": {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "title": "qkqpttgf/OneManager-php"
   },
   "https://juejin.cn/post/7716429497763250185": {
@@ -10319,6 +10319,198 @@
   "title:自动检测更新方案": {
    "date": "2026-12-14",
    "title": "自动检测更新方案"
+  },
+  "https://juejin.cn/post/7719040580436918313": {
+   "date": "2026-12-15",
+   "title": "前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升"
+  },
+  "title:前端生成10000页矢量pdf耗时不到10秒，dompdf.jsv2.0.9版本性能大提升": {
+   "date": "2026-12-15",
+   "title": "前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升"
+  },
+  "https://juejin.cn/post/7718958316717719587": {
+   "date": "2026-12-15",
+   "title": "有些问题前端仔也可能比ai好？hover 触发布局变化无限抖动问题"
+  },
+  "title:有些问题前端仔也可能比ai好？hover触发布局变化无限抖动问题": {
+   "date": "2026-12-15",
+   "title": "有些问题前端仔也可能比ai好？hover 触发布局变化无限抖动问题"
+  },
+  "https://huggingface.co/thinkingmachines/inkling-2-mini-base": {
+   "date": "2026-12-15",
+   "title": "thinkingmachines/Inkling-2-Mini-Base"
+  },
+  "title:thinkingmachines/inkling-2-mini-base": {
+   "date": "2026-12-15",
+   "title": "thinkingmachines/Inkling-2-Mini-Base"
+  },
+  "https://huggingface.co/spaces/daankular/qwen-image-2.1-uncensored-aio-loras": {
+   "date": "2026-12-15",
+   "title": "Daankular/qwen-image-2.1-uncensored-aio-loras"
+  },
+  "title:daankular/qwen-image-2.1-uncensored-aio-loras": {
+   "date": "2026-12-15",
+   "title": "Daankular/qwen-image-2.1-uncensored-aio-loras"
+  },
+  "https://www.v2ex.com/t/1264744": {
+   "date": "2026-12-15",
+   "title": "又见食品安全问题"
+  },
+  "title:又见食品安全问题": {
+   "date": "2026-12-15",
+   "title": "又见食品安全问题"
+  },
+  "https://www.v2ex.com/t/1264726": {
+   "date": "2026-12-15",
+   "title": "家主要购买烘干机，钱不多但是很让人生气啊"
+  },
+  "title:家主要购买烘干机，钱不多但是很让人生气啊": {
+   "date": "2026-12-15",
+   "title": "家主要购买烘干机，钱不多但是很让人生气啊"
+  },
+  "https://www.v2ex.com/t/1264727": {
+   "date": "2026-12-15",
+   "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro"
+  },
+  "title:银河定投纳指和买红利低波etf的神，抽鼠标迈从a7v3pro": {
+   "date": "2026-12-15",
+   "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro"
+  },
+  "https://www.v2ex.com/t/1264729": {
+   "date": "2026-12-15",
+   "title": "AI 时代，人人都觉得自己行了感想"
+  },
+  "title:ai时代，人人都觉得自己行了感想": {
+   "date": "2026-12-15",
+   "title": "AI 时代，人人都觉得自己行了感想"
+  },
+  "https://www.v2ex.com/t/1264800": {
+   "date": "2026-12-15",
+   "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价"
+  },
+  "title:上架deepseek-v4.1-flash-1214，送¥10测试，全天闲时价": {
+   "date": "2026-12-15",
+   "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价"
+  },
+  "https://huggingface.co/spaces/rjwittams/earshot": {
+   "date": "2026-12-15",
+   "title": "rjwittams/earshot"
+  },
+  "title:rjwittams/earshot": {
+   "date": "2026-12-15",
+   "title": "rjwittams/earshot"
+  },
+  "https://www.v2ex.com/t/1264752": {
+   "date": "2026-12-15",
+   "title": "我在杭州吃过的 32 家最好吃的店"
+  },
+  "title:我在杭州吃过的32家最好吃的店": {
+   "date": "2026-12-15",
+   "title": "我在杭州吃过的 32 家最好吃的店"
+  },
+  "https://www.v2ex.com/t/1264768": {
+   "date": "2026-12-15",
+   "title": "AI 时代已经没有人关注软件质量了吗？"
+  },
+  "title:ai时代已经没有人关注软件质量了吗？": {
+   "date": "2026-12-15",
+   "title": "AI 时代已经没有人关注软件质量了吗？"
+  },
+  "https://www.v2ex.com/t/1264779": {
+   "date": "2026-12-15",
+   "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？"
+  },
+  "title:临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？": {
+   "date": "2026-12-15",
+   "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？"
+  },
+  "https://www.v2ex.com/t/1264741": {
+   "date": "2026-12-15",
+   "title": "老铁们，早上骑自行车被开门杀了"
+  },
+  "title:老铁们，早上骑自行车被开门杀了": {
+   "date": "2026-12-15",
+   "title": "老铁们，早上骑自行车被开门杀了"
+  },
+  "https://www.v2ex.com/t/1264723": {
+   "date": "2026-12-15",
+   "title": "24h 实测可用率全公开+刚上 gpt-6.3-astra/DeepSeek-1214，回帖送¥10 随便测"
+  },
+  "title:24h实测可用率全公开+刚上gpt-6.3-astra/deepseek-1214，回帖送¥10随便测": {
+   "date": "2026-12-15",
+   "title": "24h 实测可用率全公开+刚上 gpt-6.3-astra/DeepSeek-1214，回帖送¥10 随便测"
+  },
+  "https://juejin.cn/post/7719049794891071514": {
+   "date": "2026-12-15",
+   "title": "用 GPT-6.3 Astra 做实时 3D，重现《江城子·密州出猎》"
+  },
+  "title:用gpt-6.3astra做实时3d，重现《江城子·密州出猎》": {
+   "date": "2026-12-15",
+   "title": "用 GPT-6.3 Astra 做实时 3D，重现《江城子·密州出猎》"
+  },
+  "https://juejin.cn/post/7719064515811295283": {
+   "date": "2026-12-15",
+   "title": "开源项目|给 DeepSeek Harness 加一个创作工作台和一个精选插件面板"
+  },
+  "title:开源项目|给deepseekharness加一个创作工作台和一个精选插件面板": {
+   "date": "2026-12-15",
+   "title": "开源项目|给 DeepSeek Harness 加一个创作工作台和一个精选插件面板"
+  },
+  "https://juejin.cn/post/7718858934271361050": {
+   "date": "2026-12-15",
+   "title": "Web消息实时推送的8种方案"
+  },
+  "title:web消息实时推送的8种方案": {
+   "date": "2026-12-15",
+   "title": "Web消息实时推送的8种方案"
+  },
+  "https://juejin.cn/post/7719149243932852233": {
+   "date": "2026-12-15",
+   "title": "别再给 AI Agent 安排产品经理、技术总监和程序员了"
+  },
+  "title:别再给aiagent安排产品经理、技术总监和程序员了": {
+   "date": "2026-12-15",
+   "title": "别再给 AI Agent 安排产品经理、技术总监和程序员了"
+  },
+  "https://juejin.cn/post/7719089686044246050": {
+   "date": "2026-12-15",
+   "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在"
+  },
+  "title:3分钟看懂deepseek1214：昇腾混训、耗时减半，但差距也确实存在": {
+   "date": "2026-12-15",
+   "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在"
+  },
+  "https://juejin.cn/post/7719077815522181156": {
+   "date": "2026-12-15",
+   "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。"
+  },
+  "title:codex（6.3astra）最新焚诀，快快快快快快。": {
+   "date": "2026-12-15",
+   "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。"
+  },
+  "https://juejin.cn/post/7718602594708504586": {
+   "date": "2026-12-15",
+   "title": "Flutter Deferred Components 终于要支持 Play Feature Delivery"
+  },
+  "title:flutterdeferredcomponents终于要支持playfeaturedelivery": {
+   "date": "2026-12-15",
+   "title": "Flutter Deferred Components 终于要支持 Play Feature Delivery"
+  },
+  "https://juejin.cn/post/7718270425839812618": {
+   "date": "2026-12-15",
+   "title": "Qwen4-35B-A3B 和 Qwen3.6 比，到底改了哪四处？"
+  },
+  "title:qwen4-35b-a3b和qwen3.6比，到底改了哪四处？": {
+   "date": "2026-12-15",
+   "title": "Qwen4-35B-A3B 和 Qwen3.6 比，到底改了哪四处？"
+  },
+  "https://juejin.cn/post/7718256904188182538": {
+   "date": "2026-12-15",
+   "title": "同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP"
+  },
+  "title:同样的话别反复教ai：重复流程做成skill，外部工具接mcp": {
+   "date": "2026-12-15",
+   "title": "同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP"
   }
  }
 }
