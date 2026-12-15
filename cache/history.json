@@ -1277,11 +1277,11 @@
    "title": "用 AI 给娃做了一个识物游戏：一份 2.3MB 的单文件 HTML，126 张卡片、三种玩法，手机平板打开就能玩"
   },
   "https://github.com/obra/superpowers": {
-   "date": "2026-12-01",
+   "date": "2026-12-15",
    "title": "obra/superpowers"
   },
   "title:obra/superpowers": {
-   "date": "2026-12-01",
+   "date": "2026-12-15",
    "title": "obra/superpowers"
   },
   "https://github.com/affaan-m/ecc": {
@@ -6449,11 +6449,11 @@
    "title": "前端设计模式：工厂模式（Factory Pattern）应用场景与实现"
   },
   "https://github.com/mattpocock/skills": {
-   "date": "2026-12-04",
+   "date": "2026-12-15",
    "title": "mattpocock/skills"
   },
   "title:mattpocock/skills": {
-   "date": "2026-12-04",
+   "date": "2026-12-15",
    "title": "mattpocock/skills"
   },
   "https://github.com/tauricresearch/tradingagents": {
@@ -6785,11 +6785,11 @@
    "title": "WebReflection/linkedom"
   },
   "https://github.com/bittersecurity/decepticon": {
-   "date": "2026-12-05",
+   "date": "2026-12-15",
    "title": "BitterSecurity/Decepticon"
   },
   "title:bittersecurity/decepticon": {
-   "date": "2026-12-05",
+   "date": "2026-12-15",
    "title": "BitterSecurity/Decepticon"
   },
   "https://huggingface.co/atomicchat/qwen4-35b-a3b-uncensored-gguf": {
@@ -10511,6 +10511,102 @@
   "title:同样的话别反复教ai：重复流程做成skill，外部工具接mcp": {
    "date": "2026-12-15",
    "title": "同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP"
+  },
+  "https://github.com/openai/plugins": {
+   "date": "2026-12-15",
+   "title": "openai/plugins"
+  },
+  "title:openai/plugins": {
+   "date": "2026-12-15",
+   "title": "openai/plugins"
+  },
+  "https://github.com/danieldaeschle/rusty-teams": {
+   "date": "2026-12-15",
+   "title": "danieldaeschle/rusty-teams"
+  },
+  "title:danieldaeschle/rusty-teams": {
+   "date": "2026-12-15",
+   "title": "danieldaeschle/rusty-teams"
+  },
+  "https://huggingface.co/steelmanlabs/dexter-1-0.8b": {
+   "date": "2026-12-15",
+   "title": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  "title:steelmanlabs/dexter-1-0.8b": {
+   "date": "2026-12-15",
+   "title": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  "https://www.v2ex.com/t/1264795": {
+   "date": "2026-12-15",
+   "title": "感觉人生没什么新鲜的事物"
+  },
+  "title:感觉人生没什么新鲜的事物": {
+   "date": "2026-12-15",
+   "title": "感觉人生没什么新鲜的事物"
+  },
+  "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle": {
+   "date": "2026-12-15",
+   "title": "pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle"
+  },
+  "title:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle": {
+   "date": "2026-12-15",
+   "title": "pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle"
+  },
+  "https://juejin.cn/post/7719326543907241994": {
+   "date": "2026-12-15",
+   "title": "GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？"
+  },
+  "title:gpt-6.3astra怎么配，才能花更少的钱拿到更好的结果？": {
+   "date": "2026-12-15",
+   "title": "GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？"
+  },
+  "https://juejin.cn/post/7719110819489841215": {
+   "date": "2026-12-15",
+   "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流"
+  },
+  "title:从gpt-6.3astra的“惨绝人寰”聊起：java工程师如何接住长任务、原生音视频与agent洪流": {
+   "date": "2026-12-15",
+   "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流"
+  },
+  "https://juejin.cn/post/7718062430715445288": {
+   "date": "2026-12-15",
+   "title": "Orca是什么，又不是什么"
+  },
+  "title:orca是什么，又不是什么": {
+   "date": "2026-12-15",
+   "title": "Orca是什么，又不是什么"
+  },
+  "https://juejin.cn/post/7718271827948453928": {
+   "date": "2026-12-15",
+   "title": "🧵 CSS 动画凭什么比 JS 动画更流畅？搞懂这两个线程就明白了"
+  },
+  "title:🧵css动画凭什么比js动画更流畅？搞懂这两个线程就明白了": {
+   "date": "2026-12-15",
+   "title": "🧵 CSS 动画凭什么比 JS 动画更流畅？搞懂这两个线程就明白了"
+  },
+  "https://juejin.cn/post/7719012921184157736": {
+   "date": "2026-12-15",
+   "title": "为什么我们删掉了 Agent 80% 的工具"
+  },
+  "title:为什么我们删掉了agent80%的工具": {
+   "date": "2026-12-15",
+   "title": "为什么我们删掉了 Agent 80% 的工具"
+  },
+  "https://juejin.cn/post/7718684472343035945": {
+   "date": "2026-12-15",
+   "title": "传到 Agent 里的图片、视频、文件，模型到底看见了什么？"
+  },
+  "title:传到agent里的图片、视频、文件，模型到底看见了什么？": {
+   "date": "2026-12-15",
+   "title": "传到 Agent 里的图片、视频、文件，模型到底看见了什么？"
+  },
+  "https://juejin.cn/post/7718649895091503139": {
+   "date": "2026-12-15",
+   "title": "电商埋点系统实战：10 万 QPS 下如何做到不丢、不重、PV/UV 秒级出数，附完整DEMO"
+  },
+  "title:电商埋点系统实战：10万qps下如何做到不丢、不重、pv/uv秒级出数，附完整demo": {
+   "date": "2026-12-15",
+   "title": "电商埋点系统实战：10 万 QPS 下如何做到不丢、不重、PV/UV 秒级出数，附完整DEMO"
   }
  }
 }
