@@ -1157,19 +1157,19 @@
    "title": "anran-world/Anranawsl"
   },
   "https://github.com/sglfree/freesky": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "sglfree/freesky"
   },
   "title:sglfree/freesky": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "sglfree/freesky"
   },
   "https://github.com/wenzhixin/bootstrap-table-examples": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "wenzhixin/bootstrap-table-examples"
   },
   "title:wenzhixin/bootstrap-table-examples": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "wenzhixin/bootstrap-table-examples"
   },
   "https://github.com/elementalsouls/claude-bughunter": {
@@ -1645,11 +1645,11 @@
    "title": "开源！我们用知识图谱重构了电子档案，AI 驱动全文智能关联"
   },
   "https://github.com/mustache/mustache.github.com": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "mustache/mustache.github.com"
   },
   "title:mustache/mustache.github.com": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "mustache/mustache.github.com"
   },
   "https://github.com/n8n-io/n8n": {
@@ -3821,11 +3821,11 @@
    "title": "Gemini AI Pro 黑五优惠怎么获得？"
   },
   "https://gitee.com/withthesea/ai-diy-video": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "与山与海与风与人间/镜语 JingYu"
   },
   "title:与山与海与风与人间/镜语jingyu": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "与山与海与风与人间/镜语 JingYu"
   },
   "https://juejin.cn/post/7711270361384222760": {
@@ -5913,11 +5913,11 @@
    "title": "AI 带来平权还是极权？"
   },
   "https://gitee.com/qiantongtech/qmodel": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "千桐科技/qModel"
   },
   "title:千桐科技/qmodel": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "千桐科技/qModel"
   },
   "https://www.v2ex.com/t/1261485": {
@@ -6033,11 +6033,11 @@
    "title": "我给 61 个前端库排了两次名，最多差了 46 位"
   },
   "https://www.modelscope.cn/models/minimax/minimax-h3-image": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "MiniMax/MiniMax-H3-Image"
   },
   "title:minimax/minimax-h3-image": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "MiniMax/MiniMax-H3-Image"
   },
   "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored": {
@@ -8281,11 +8281,11 @@
    "title": "hindsightai/hindsight"
   },
   "https://github.com/mksglu/context-mode": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "mksglu/context-mode"
   },
   "title:mksglu/context-mode": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "mksglu/context-mode"
   },
   "https://github.com/langbot-app/langbot": {
@@ -8321,11 +8321,11 @@
    "title": "PurpleDoubleD/locally-uncensored"
   },
   "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "zerogpu-aoti/wan2-2-fp8da-aoti-faster"
   },
   "title:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "title": "zerogpu-aoti/wan2-2-fp8da-aoti-faster"
   },
   "https://huggingface.co/genspi/vidu-s3": {
@@ -10607,6 +10607,174 @@
   "title:电商埋点系统实战：10万qps下如何做到不丢、不重、pv/uv秒级出数，附完整demo": {
    "date": "2026-12-15",
    "title": "电商埋点系统实战：10 万 QPS 下如何做到不丢、不重、PV/UV 秒级出数，附完整DEMO"
+  },
+  "https://github.com/lesferch/winsetview": {
+   "date": "2026-12-16",
+   "title": "LesFerch/WinSetView"
+  },
+  "title:lesferch/winsetview": {
+   "date": "2026-12-16",
+   "title": "LesFerch/WinSetView"
+  },
+  "https://github.com/lunarmodules/luasocket": {
+   "date": "2026-12-16",
+   "title": "lunarmodules/luasocket"
+  },
+  "title:lunarmodules/luasocket": {
+   "date": "2026-12-16",
+   "title": "lunarmodules/luasocket"
+  },
+  "https://huggingface.co/cloudflare/clef-2": {
+   "date": "2026-12-16",
+   "title": "Cloudflare/clef-2"
+  },
+  "title:cloudflare/clef-2": {
+   "date": "2026-12-16",
+   "title": "Cloudflare/clef-2"
+  },
+  "https://www.v2ex.com/t/1265049": {
+   "date": "2026-12-16",
+   "title": "又要加税了，太难了"
+  },
+  "title:又要加税了，太难了": {
+   "date": "2026-12-16",
+   "title": "又要加税了，太难了"
+  },
+  "https://www.v2ex.com/t/1264834": {
+   "date": "2026-12-16",
+   "title": "[已满 7 月] 一个真正一目了然的自建 Codex 中转站"
+  },
+  "title:[已满7月]一个真正一目了然的自建codex中转站": {
+   "date": "2026-12-16",
+   "title": "[已满 7 月] 一个真正一目了然的自建 Codex 中转站"
+  },
+  "https://www.v2ex.com/t/1264860": {
+   "date": "2026-12-16",
+   "title": "为什么高铁站台不弄密闭的吸烟室"
+  },
+  "title:为什么高铁站台不弄密闭的吸烟室": {
+   "date": "2026-12-16",
+   "title": "为什么高铁站台不弄密闭的吸烟室"
+  },
+  "https://www.v2ex.com/t/1264847": {
+   "date": "2026-12-16",
+   "title": "调查：你们在用的截图工具&翻译工具&剪切板工具是什么？"
+  },
+  "title:调查：你们在用的截图工具&翻译工具&剪切板工具是什么？": {
+   "date": "2026-12-16",
+   "title": "调查：你们在用的截图工具&翻译工具&剪切板工具是什么？"
+  },
+  "https://www.v2ex.com/t/1265046": {
+   "date": "2026-12-16",
+   "title": "最近打算换汽车轮胎(第一次换)，佬们有没有好物推荐，感谢分享"
+  },
+  "title:最近打算换汽车轮胎(第一次换)，佬们有没有好物推荐，感谢分享": {
+   "date": "2026-12-16",
+   "title": "最近打算换汽车轮胎(第一次换)，佬们有没有好物推荐，感谢分享"
+  },
+  "https://www.v2ex.com/t/1265047": {
+   "date": "2026-12-16",
+   "title": "地铁是最伟大的发明了吧"
+  },
+  "title:地铁是最伟大的发明了吧": {
+   "date": "2026-12-16",
+   "title": "地铁是最伟大的发明了吧"
+  },
+  "https://www.v2ex.com/t/1265055": {
+   "date": "2026-12-16",
+   "title": "健身计划，中年老登势在必行"
+  },
+  "title:健身计划，中年老登势在必行": {
+   "date": "2026-12-16",
+   "title": "健身计划，中年老登势在必行"
+  },
+  "https://www.v2ex.com/t/1265048": {
+   "date": "2026-12-16",
+   "title": "飞机仅 3C 认证的充电宝后面又不能登机了要"
+  },
+  "title:飞机仅3c认证的充电宝后面又不能登机了要": {
+   "date": "2026-12-16",
+   "title": "飞机仅 3C 认证的充电宝后面又不能登机了要"
+  },
+  "https://www.v2ex.com/t/1264939": {
+   "date": "2026-12-16",
+   "title": "还有半个小时下班了，想问下大家是怎么谈恋爱的嘿嘿"
+  },
+  "title:还有半个小时下班了，想问下大家是怎么谈恋爱的嘿嘿": {
+   "date": "2026-12-16",
+   "title": "还有半个小时下班了，想问下大家是怎么谈恋爱的嘿嘿"
+  },
+  "https://www.v2ex.com/t/1265044": {
+   "date": "2026-12-16",
+   "title": "今天好冷啊，你们那边今天多少度？"
+  },
+  "title:今天好冷啊，你们那边今天多少度？": {
+   "date": "2026-12-16",
+   "title": "今天好冷啊，你们那边今天多少度？"
+  },
+  "https://huggingface.co/spaces/facebook/grog3d": {
+   "date": "2026-12-16",
+   "title": "facebook/grog3d"
+  },
+  "title:facebook/grog3d": {
+   "date": "2026-12-16",
+   "title": "facebook/grog3d"
+  },
+  "https://juejin.cn/post/7719435503519891471": {
+   "date": "2026-12-16",
+   "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清"
+  },
+  "title:openai刚发布的skydive是什么：用法、限制和优缺点一次讲清": {
+   "date": "2026-12-16",
+   "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清"
+  },
+  "https://juejin.cn/post/7719444319359451174": {
+   "date": "2026-12-16",
+   "title": "自从吸上了 ego-lite，我已经放弃 Chrome 了"
+  },
+  "title:自从吸上了ego-lite，我已经放弃chrome了": {
+   "date": "2026-12-16",
+   "title": "自从吸上了 ego-lite，我已经放弃 Chrome 了"
+  },
+  "https://juejin.cn/post/7719149243932753929": {
+   "date": "2026-12-16",
+   "title": "DeepSeek 1214实测：稳稳接住长任务"
+  },
+  "title:deepseek1214实测：稳稳接住长任务": {
+   "date": "2026-12-16",
+   "title": "DeepSeek 1214实测：稳稳接住长任务"
+  },
+  "https://juejin.cn/post/7719048320681918474": {
+   "date": "2026-12-16",
+   "title": "Flutter Release 也有机会抓取 Dart Heap 引用链了"
+  },
+  "title:flutterrelease也有机会抓取dartheap引用链了": {
+   "date": "2026-12-16",
+   "title": "Flutter Release 也有机会抓取 Dart Heap 引用链了"
+  },
+  "https://juejin.cn/post/7719046676643692587": {
+   "date": "2026-12-16",
+   "title": "🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图"
+  },
+  "title:🔥🔥别再让llm决定关键执行顺序：用langgraphstategraph把agent失控风险关进流程图": {
+   "date": "2026-12-16",
+   "title": "🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图"
+  },
+  "https://juejin.cn/post/7719427367622803465": {
+   "date": "2026-12-16",
+   "title": "反重力接入 Cua Driver，我又震惊瘫坐了"
+  },
+  "title:反重力接入cuadriver，我又震惊瘫坐了": {
+   "date": "2026-12-16",
+   "title": "反重力接入 Cua Driver，我又震惊瘫坐了"
+  },
+  "https://juejin.cn/post/7718643211418812416": {
+   "date": "2026-12-16",
+   "title": "外勤打卡定位总飘？一套可运行的 Android 方案（隐私合规 + 电子围栏 + 实测对比）"
+  },
+  "title:外勤打卡定位总飘？一套可运行的android方案（隐私合规+电子围栏+实测对比）": {
+   "date": "2026-12-16",
+   "title": "外勤打卡定位总飘？一套可运行的 Android 方案（隐私合规 + 电子围栏 + 实测对比）"
   }
  }
 }
