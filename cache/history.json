@@ -2229,11 +2229,11 @@
    "title": "不是，鸽们，你 6"
   },
   "https://huggingface.co/spaces/lakonik/pi-h3": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "Lakonik/pi-H3"
   },
   "title:lakonik/pi-h3": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "Lakonik/pi-H3"
   },
   "https://juejin.cn/post/7709679151842246697": {
@@ -2293,11 +2293,11 @@
    "title": "GitHub Actions 快速入门+场景实践案例"
   },
   "https://github.com/rootmytv/rootmytv.github.io": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "RootMyTV/RootMyTV.github.io"
   },
   "title:rootmytv/rootmytv.github.io": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "RootMyTV/RootMyTV.github.io"
   },
   "https://huggingface.co/spaces/agent-memory-leaderboard/leaderboard": {
@@ -4469,11 +4469,11 @@
    "title": "不会写代码，也能做微信小程序：WorkBuddy 上手教程"
   },
   "https://github.com/vasturiano/react-force-graph": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "vasturiano/react-force-graph"
   },
   "title:vasturiano/react-force-graph": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "vasturiano/react-force-graph"
   },
   "https://juejin.cn/post/7712564916964065299": {
@@ -6505,11 +6505,11 @@
    "title": "thesysdev/openui"
   },
   "https://huggingface.co/qwen/qwen4-35b-a3b": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "Qwen/Qwen4-35B-A3B"
   },
   "title:qwen/qwen4-35b-a3b": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "Qwen/Qwen4-35B-A3B"
   },
   "https://github.com/ravindu644/droidspaces-oss": {
@@ -6521,11 +6521,11 @@
    "title": "ravindu644/Droidspaces-OSS"
   },
   "https://huggingface.co/unsloth/qwen4-35b-a3b-gguf": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "unsloth/Qwen4-35B-A3B-GGUF"
   },
   "title:unsloth/qwen4-35b-a3b-gguf": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "unsloth/Qwen4-35B-A3B-GGUF"
   },
   "https://huggingface.co/qwen/qwen4-35b-a3b-fp8": {
@@ -9073,11 +9073,11 @@
    "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2"
   },
   "https://huggingface.co/ideogram-ai/ideogram-4.6-dev-comfy": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "ideogram-ai/Ideogram-4.6-dev-Comfy"
   },
   "title:ideogram-ai/ideogram-4.6-dev-comfy": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "ideogram-ai/Ideogram-4.6-dev-Comfy"
   },
   "https://www.v2ex.com/t/1263917": {
@@ -9113,11 +9113,11 @@
    "title": "做一个 18 禁网站的核心挑战是什么？"
   },
   "https://gitee.com/tianyehome/windevmate": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "汪志强/极客伴侣"
   },
   "title:汪志强/极客伴侣": {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "title": "汪志强/极客伴侣"
   },
   "https://juejin.cn/post/7717572795618377743": {
@@ -11239,6 +11239,150 @@
   "title:如何为agent编写好用的工具：核心原理与实战拆解": {
    "date": "2026-12-17",
    "title": "如何为 Agent 编写好用的工具：核心原理与实战拆解"
+  },
+  "https://github.com/growingdatafoundation/awesome-agriculture": {
+   "date": "2026-12-18",
+   "title": "growingdatafoundation/awesome-agriculture"
+  },
+  "title:growingdatafoundation/awesome-agriculture": {
+   "date": "2026-12-18",
+   "title": "growingdatafoundation/awesome-agriculture"
+  },
+  "https://huggingface.co/spaces/frameai4687/omni-video-factory": {
+   "date": "2026-12-18",
+   "title": "FrameAI4687/Omni-Video-Factory"
+  },
+  "title:frameai4687/omni-video-factory": {
+   "date": "2026-12-18",
+   "title": "FrameAI4687/Omni-Video-Factory"
+  },
+  "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": {
+   "date": "2026-12-18",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  "title:mistralai/nemochonk-nano-95b-a7b-preview": {
+   "date": "2026-12-18",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  "https://www.v2ex.com/t/1265537": {
+   "date": "2026-12-18",
+   "title": "个人微信自动收款，终于跑通了！"
+  },
+  "title:个人微信自动收款，终于跑通了！": {
+   "date": "2026-12-18",
+   "title": "个人微信自动收款，终于跑通了！"
+  },
+  "https://www.v2ex.com/t/1265609": {
+   "date": "2026-12-18",
+   "title": "一觉醒来，全公司的账号全部被封....."
+  },
+  "title:一觉醒来，全公司的账号全部被封.....": {
+   "date": "2026-12-18",
+   "title": "一觉醒来，全公司的账号全部被封....."
+  },
+  "https://www.v2ex.com/t/1265478": {
+   "date": "2026-12-18",
+   "title": "下个月提车了，几个问题请教下大家"
+  },
+  "title:下个月提车了，几个问题请教下大家": {
+   "date": "2026-12-18",
+   "title": "下个月提车了，几个问题请教下大家"
+  },
+  "https://www.v2ex.com/t/1265434": {
+   "date": "2026-12-18",
+   "title": "我是大嘴，把你电脑中不需要的文件交给我！"
+  },
+  "title:我是大嘴，把你电脑中不需要的文件交给我！": {
+   "date": "2026-12-18",
+   "title": "我是大嘴，把你电脑中不需要的文件交给我！"
+  },
+  "https://huggingface.co/spaces/poij3012/myspace": {
+   "date": "2026-12-18",
+   "title": "Poij3012/Myspace"
+  },
+  "title:poij3012/myspace": {
+   "date": "2026-12-18",
+   "title": "Poij3012/Myspace"
+  },
+  "https://www.v2ex.com/t/1265438": {
+   "date": "2026-12-18",
+   "title": "密码保存软件真的安全吗？"
+  },
+  "title:密码保存软件真的安全吗？": {
+   "date": "2026-12-18",
+   "title": "密码保存软件真的安全吗？"
+  },
+  "https://www.v2ex.com/t/1265493": {
+   "date": "2026-12-18",
+   "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊"
+  },
+  "title:大家体验skydive了吗，这么逆天但是站里好像没人聊": {
+   "date": "2026-12-18",
+   "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊"
+  },
+  "https://www.v2ex.com/t/1265642": {
+   "date": "2026-12-18",
+   "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?"
+  },
+  "title:早上跟同事讨论了手机上的云服务的问题.大伙都开云服务了吗?": {
+   "date": "2026-12-18",
+   "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?"
+  },
+  "https://huggingface.co/spaces/amazon-far/ora": {
+   "date": "2026-12-18",
+   "title": "Amazon-FAR/Ora"
+  },
+  "title:amazon-far/ora": {
+   "date": "2026-12-18",
+   "title": "Amazon-FAR/Ora"
+  },
+  "https://gitee.com/skyfireitdiy/jarvis": {
+   "date": "2026-12-18",
+   "title": "skyfire/Jarvis"
+  },
+  "title:skyfire/jarvis": {
+   "date": "2026-12-18",
+   "title": "skyfire/Jarvis"
+  },
+  "https://juejin.cn/post/7719813835267784755": {
+   "date": "2026-12-18",
+   "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？"
+  },
+  "title:🤖prompt、context、harness之后，goalengineering为什么成了新顶层？": {
+   "date": "2026-12-18",
+   "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？"
+  },
+  "https://juejin.cn/post/7719736821845704745": {
+   "date": "2026-12-18",
+   "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体"
+  },
+  "title:静态ui已死：把这13个动效仓库交给你的智能体": {
+   "date": "2026-12-18",
+   "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体"
+  },
+  "https://juejin.cn/post/7719719911371718683": {
+   "date": "2026-12-18",
+   "title": "一个购物车，藏着 JavaScript 的 9 个设计取舍"
+  },
+  "title:一个购物车，藏着javascript的9个设计取舍": {
+   "date": "2026-12-18",
+   "title": "一个购物车，藏着 JavaScript 的 9 个设计取舍"
+  },
+  "https://juejin.cn/post/7719415435871109156": {
+   "date": "2026-12-18",
+   "title": "🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出"
+  },
+  "title:🔥🔥agent执行中断了怎么办？必须掌握langgraph的持久化、中断恢复与流式输出": {
+   "date": "2026-12-18",
+   "title": "🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出"
+  },
+  "https://juejin.cn/post/7719405653012217890": {
+   "date": "2026-12-18",
+   "title": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比"
+  },
+  "title:大模型多轮对话上下文管理：滑动窗口、token预算与摘要压缩的实现对比": {
+   "date": "2026-12-18",
+   "title": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比"
   }
  }
 }
