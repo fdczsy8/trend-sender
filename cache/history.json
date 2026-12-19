@@ -11779,6 +11779,326 @@
   "title:persistent持久模式：model和harness再次交汇": {
    "date": "2026-12-19",
    "title": "Persistent 持久模式：Model 和 Harness 再次交汇"
+  },
+  "https://huggingface.co/spaces/kingnish/chotu-tts": {
+   "date": "2026-12-19",
+   "title": "KingNish/Chotu-TTS"
+  },
+  "title:kingnish/chotu-tts": {
+   "date": "2026-12-19",
+   "title": "KingNish/Chotu-TTS"
+  },
+  "https://juejin.cn/post/7719736821846163497": {
+   "date": "2026-12-19",
+   "title": "前端大文件上传别再直接 `new FormData` 了：分片、秒传、断点续传一次讲透"
+  },
+  "title:前端大文件上传别再直接`newformdata`了：分片、秒传、断点续传一次讲透": {
+   "date": "2026-12-19",
+   "title": "前端大文件上传别再直接 `new FormData` 了：分片、秒传、断点续传一次讲透"
+  },
+  "https://github.com/immich-app/immich": {
+   "date": "2026-12-19",
+   "title": "immich-app/immich"
+  },
+  "title:immich-app/immich": {
+   "date": "2026-12-19",
+   "title": "immich-app/immich"
+  },
+  "https://github.com/sickn33/agentic-awesome-skills": {
+   "date": "2026-12-19",
+   "title": "sickn33/agentic-awesome-skills"
+  },
+  "title:sickn33/agentic-awesome-skills": {
+   "date": "2026-12-19",
+   "title": "sickn33/agentic-awesome-skills"
+  },
+  "https://github.com/hkuds/vibe-trading": {
+   "date": "2026-12-19",
+   "title": "HKUDS/Vibe-Trading"
+  },
+  "title:hkuds/vibe-trading": {
+   "date": "2026-12-19",
+   "title": "HKUDS/Vibe-Trading"
+  },
+  "https://github.com/antirez/ds4": {
+   "date": "2026-12-19",
+   "title": "antirez/ds4"
+  },
+  "title:antirez/ds4": {
+   "date": "2026-12-19",
+   "title": "antirez/ds4"
+  },
+  "https://github.com/0x4m4/hexstrike-ai": {
+   "date": "2026-12-19",
+   "title": "0x4m4/hexstrike-ai"
+  },
+  "title:0x4m4/hexstrike-ai": {
+   "date": "2026-12-19",
+   "title": "0x4m4/hexstrike-ai"
+  },
+  "https://github.com/seemoo-lab/openhaystack": {
+   "date": "2026-12-19",
+   "title": "seemoo-lab/openhaystack"
+  },
+  "title:seemoo-lab/openhaystack": {
+   "date": "2026-12-19",
+   "title": "seemoo-lab/openhaystack"
+  },
+  "https://github.com/google/gnm": {
+   "date": "2026-12-19",
+   "title": "google/GNM"
+  },
+  "title:google/gnm": {
+   "date": "2026-12-19",
+   "title": "google/GNM"
+  },
+  "https://huggingface.co/banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf": {
+   "date": "2026-12-19",
+   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
+  },
+  "title:banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf": {
+   "date": "2026-12-19",
+   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
+  },
+  "https://github.com/hiveforensics-ai/knolo-core": {
+   "date": "2026-12-19",
+   "title": "HiveForensics-AI/knolo-core"
+  },
+  "title:hiveforensics-ai/knolo-core": {
+   "date": "2026-12-19",
+   "title": "HiveForensics-AI/knolo-core"
+  },
+  "https://www.v2ex.com/t/1265894": {
+   "date": "2026-12-19",
+   "title": "[求助] 先接受保底 Offer，还是继续等机会"
+  },
+  "title:[求助]先接受保底offer，还是继续等机会": {
+   "date": "2026-12-19",
+   "title": "[求助] 先接受保底 Offer，还是继续等机会"
+  },
+  "https://huggingface.co/spaces/webgpu-kernels/diffusers.js": {
+   "date": "2026-12-19",
+   "title": "webgpu-kernels/diffusers.js"
+  },
+  "title:webgpu-kernels/diffusers.js": {
+   "date": "2026-12-19",
+   "title": "webgpu-kernels/diffusers.js"
+  },
+  "https://www.v2ex.com/t/1265858": {
+   "date": "2026-12-19",
+   "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端"
+  },
+  "title:nativewarden，一个开源的跨平台bitwarden原生桌面客户端": {
+   "date": "2026-12-19",
+   "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端"
+  },
+  "https://www.v2ex.com/t/1265869": {
+   "date": "2026-12-19",
+   "title": "工作困境，该何去何从(二)"
+  },
+  "title:工作困境，该何去何从(二)": {
+   "date": "2026-12-19",
+   "title": "工作困境，该何去何从(二)"
+  },
+  "https://www.v2ex.com/t/1265888": {
+   "date": "2026-12-19",
+   "title": "@88.com 完美邮箱即将停止运营"
+  },
+  "title:@88.com完美邮箱即将停止运营": {
+   "date": "2026-12-19",
+   "title": "@88.com 完美邮箱即将停止运营"
+  },
+  "https://www.v2ex.com/t/1265929": {
+   "date": "2026-12-19",
+   "title": "尊界 V800 S800 等召回"
+  },
+  "title:尊界v800s800等召回": {
+   "date": "2026-12-19",
+   "title": "尊界 V800 S800 等召回"
+  },
+  "https://www.v2ex.com/t/1265863": {
+   "date": "2026-12-19",
+   "title": "你们的 Claude 日常够用嘛"
+  },
+  "title:你们的claude日常够用嘛": {
+   "date": "2026-12-19",
+   "title": "你们的 Claude 日常够用嘛"
+  },
+  "https://www.v2ex.com/t/1265867": {
+   "date": "2026-12-19",
+   "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃"
+  },
+  "title:参考https://edge.v2ex.com/t/1259198规范做了个ios的液态玻璃": {
+   "date": "2026-12-19",
+   "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃"
+  },
+  "https://www.v2ex.com/t/1265904": {
+   "date": "2026-12-19",
+   "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？"
+  },
+  "title:有人使用苹果id来支付claude订阅的吗？你们目前都怎么充值的？": {
+   "date": "2026-12-19",
+   "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？"
+  },
+  "https://www.v2ex.com/t/1265956": {
+   "date": "2026-12-19",
+   "title": "大家跑本地模型吗？"
+  },
+  "title:大家跑本地模型吗？": {
+   "date": "2026-12-19",
+   "title": "大家跑本地模型吗？"
+  },
+  "https://www.v2ex.com/t/1265865": {
+   "date": "2026-12-19",
+   "title": "购买美区礼品卡不用的时候不要兑换在 apple 账号中，因为账号被封，钱就没了"
+  },
+  "title:购买美区礼品卡不用的时候不要兑换在apple账号中，因为账号被封，钱就没了": {
+   "date": "2026-12-19",
+   "title": "购买美区礼品卡不用的时候不要兑换在 apple 账号中，因为账号被封，钱就没了"
+  },
+  "https://gitee.com/c66974195/cylinx": {
+   "date": "2026-12-19",
+   "title": "学成/Cylinx"
+  },
+  "title:学成/cylinx": {
+   "date": "2026-12-19",
+   "title": "学成/Cylinx"
+  },
+  "https://juejin.cn/post/7720318537223340032": {
+   "date": "2026-12-19",
+   "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？"
+  },
+  "title:估值75亿美元的jev，才3个月就不火了？": {
+   "date": "2026-12-19",
+   "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？"
+  },
+  "https://juejin.cn/post/7720206324656357410": {
+   "date": "2026-12-19",
+   "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样"
+  },
+  "title:ai写代码越来越快，我反而更需要统一的架构：开源kdev，让四端代码长成一个样": {
+   "date": "2026-12-19",
+   "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样"
+  },
+  "https://juejin.cn/post/7720103820781436970": {
+   "date": "2026-12-19",
+   "title": "从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录"
+  },
+  "title:从17到88tok/s：8gb显卡跑qwen4-35b的basalt部署实录": {
+   "date": "2026-12-19",
+   "title": "从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录"
+  },
+  "https://juejin.cn/post/7719770507374002216": {
+   "date": "2026-12-19",
+   "title": "Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳"
+  },
+  "title:vue3实现输入框ai灰色补全（ghosttext）：防抖、abortcontroller取消与tab采纳": {
+   "date": "2026-12-19",
+   "title": "Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳"
+  },
+  "https://juejin.cn/post/7719736821845983273": {
+   "date": "2026-12-19",
+   "title": "Skydive 真有 26 倍那么牛：最快档一周只够用 2.7 小时"
+  },
+  "title:skydive真有26倍那么牛：最快档一周只够用2.7小时": {
+   "date": "2026-12-19",
+   "title": "Skydive 真有 26 倍那么牛：最快档一周只够用 2.7 小时"
+  },
+  "https://juejin.cn/post/7720444547286056975": {
+   "date": "2026-12-19",
+   "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA"
+  },
+  "title:不预测下一个词：jepa全景拆解，从i-jepa到h-jepa": {
+   "date": "2026-12-19",
+   "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA"
+  },
+  "https://juejin.cn/post/7720151528859172902": {
+   "date": "2026-12-19",
+   "title": "Dart 3.14 修了一个 DNS Rebinding 安全问题，把 iOS 无线调试给修坏了"
+  },
+  "title:dart3.14修了一个dnsrebinding安全问题，把ios无线调试给修坏了": {
+   "date": "2026-12-19",
+   "title": "Dart 3.14 修了一个 DNS Rebinding 安全问题，把 iOS 无线调试给修坏了"
+  },
+  "https://juejin.cn/post/7720145116907995186": {
+   "date": "2026-12-19",
+   "title": "给娃做个 AI 陪写作业助手：LangChain4j 入门（十六）：一键部署"
+  },
+  "title:给娃做个ai陪写作业助手：langchain4j入门（十六）：一键部署": {
+   "date": "2026-12-19",
+   "title": "给娃做个 AI 陪写作业助手：LangChain4j 入门（十六）：一键部署"
+  },
+  "https://juejin.cn/post/7720133947695530024": {
+   "date": "2026-12-19",
+   "title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！"
+  },
+  "title:太强了！狂揽18万star，orca这个开源工具同时让多aiagent组队帮你干活！": {
+   "date": "2026-12-19",
+   "title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！"
+  },
+  "https://juejin.cn/post/7719865531159363619": {
+   "date": "2026-12-19",
+   "title": "升级 Xcode 27 才发现：取个 Window 居然都要改了（附迁移代码）"
+  },
+  "title:升级xcode27才发现：取个window居然都要改了（附迁移代码）": {
+   "date": "2026-12-19",
+   "title": "升级 Xcode 27 才发现：取个 Window 居然都要改了（附迁移代码）"
+  },
+  "https://juejin.cn/post/7720145818411171882": {
+   "date": "2026-12-19",
+   "title": "不用买 $99 苹果证书，我做了一个工具解决 Electron 跨平台应用内自动更新"
+  },
+  "title:不用买$99苹果证书，我做了一个工具解决electron跨平台应用内自动更新": {
+   "date": "2026-12-19",
+   "title": "不用买 $99 苹果证书，我做了一个工具解决 Electron 跨平台应用内自动更新"
+  },
+  "https://juejin.cn/post/7720135306116988943": {
+   "date": "2026-12-19",
+   "title": "AIX 把工具链从 Rust 换成 MoonBit，Wasm 体积降 90.6%"
+  },
+  "title:aix把工具链从rust换成moonbit，wasm体积降90.6%": {
+   "date": "2026-12-19",
+   "title": "AIX 把工具链从 Rust 换成 MoonBit，Wasm 体积降 90.6%"
+  },
+  "https://juejin.cn/post/7720135306116481039": {
+   "date": "2026-12-19",
+   "title": "还在用 Jenkins？快来试试这款简而轻的自动化部署工具吧！"
+  },
+  "title:还在用jenkins？快来试试这款简而轻的自动化部署工具吧！": {
+   "date": "2026-12-19",
+   "title": "还在用 Jenkins？快来试试这款简而轻的自动化部署工具吧！"
+  },
+  "https://juejin.cn/post/7720072182710091776": {
+   "date": "2026-12-19",
+   "title": "从网络安全到 AI 安全🎉 · 系列 01｜网络安全全景大扫盲：Web 代理、Burp 抓包改包、PoC 漏洞验证、攻击模拟与内网横向一篇讲透！"
+  },
+  "title:从网络安全到ai安全🎉·系列01｜网络安全全景大扫盲：web代理、burp抓包改包、poc漏洞验证、攻击模拟与内网横向一篇讲透！": {
+   "date": "2026-12-19",
+   "title": "从网络安全到 AI 安全🎉 · 系列 01｜网络安全全景大扫盲：Web 代理、Burp 抓包改包、PoC 漏洞验证、攻击模拟与内网横向一篇讲透！"
+  },
+  "https://juejin.cn/post/7719961911341809698": {
+   "date": "2026-12-19",
+   "title": "护城河正在论分钟蒸发：从 OpenAI Skydive 被 30 分钟开源复刻说起"
+  },
+  "title:护城河正在论分钟蒸发：从openaiskydive被30分钟开源复刻说起": {
+   "date": "2026-12-19",
+   "title": "护城河正在论分钟蒸发：从 OpenAI Skydive 被 30 分钟开源复刻说起"
+  },
+  "https://juejin.cn/post/7720206215183220774": {
+   "date": "2026-12-19",
+   "title": "vibe coding 做小游戏上线篇：真正的瓶颈在 38 天备案和严格审核"
+  },
+  "title:vibecoding做小游戏上线篇：真正的瓶颈在38天备案和严格审核": {
+   "date": "2026-12-19",
+   "title": "vibe coding 做小游戏上线篇：真正的瓶颈在 38 天备案和严格审核"
+  },
+  "https://juejin.cn/post/7719811287496687625": {
+   "date": "2026-12-19",
+   "title": "uni-app 2.x 接入微信 AI 能力尝鲜"
+  },
+  "title:uni-app2.x接入微信ai能力尝鲜": {
+   "date": "2026-12-19",
+   "title": "uni-app 2.x 接入微信 AI 能力尝鲜"
   }
  }
 }
