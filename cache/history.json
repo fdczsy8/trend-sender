@@ -7313,11 +7313,11 @@
    "title": "RinDig/icm-architect"
   },
   "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf": {
-   "date": "2026-12-13",
+   "date": "2026-12-20",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   "title:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf": {
-   "date": "2026-12-13",
+   "date": "2026-12-20",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   "https://huggingface.co/strata-engine/qwen4-35b-a3b-strata": {
@@ -12099,6 +12099,102 @@
   "title:uni-app2.x接入微信ai能力尝鲜": {
    "date": "2026-12-19",
    "title": "uni-app 2.x 接入微信 AI 能力尝鲜"
+  },
+  "https://www.v2ex.com/t/1265912": {
+   "date": "2026-12-20",
+   "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值"
+  },
+  "title:aldente限制充电上限，在2026是否仍然有使用价值": {
+   "date": "2026-12-20",
+   "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值"
+  },
+  "https://www.v2ex.com/t/1265999": {
+   "date": "2026-12-20",
+   "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？"
+  },
+  "title:各位作为一名90年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？": {
+   "date": "2026-12-20",
+   "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？"
+  },
+  "https://www.v2ex.com/t/1265885": {
+   "date": "2026-12-20",
+   "title": "2026 年度总结"
+  },
+  "title:2026年度总结": {
+   "date": "2026-12-20",
+   "title": "2026 年度总结"
+  },
+  "https://www.v2ex.com/t/1265919": {
+   "date": "2026-12-20",
+   "title": "无人检票电影院，是否会成为趋势？"
+  },
+  "title:无人检票电影院，是否会成为趋势？": {
+   "date": "2026-12-20",
+   "title": "无人检票电影院，是否会成为趋势？"
+  },
+  "https://www.v2ex.com/t/1265931": {
+   "date": "2026-12-20",
+   "title": "各位明早 GPT 重置了，你蹬完了吗？"
+  },
+  "title:各位明早gpt重置了，你蹬完了吗？": {
+   "date": "2026-12-20",
+   "title": "各位明早 GPT 重置了，你蹬完了吗？"
+  },
+  "https://juejin.cn/post/7720563847578861606": {
+   "date": "2026-12-20",
+   "title": "曾经的天才程序员，如今沦为了不会写代码的废物"
+  },
+  "title:曾经的天才程序员，如今沦为了不会写代码的废物": {
+   "date": "2026-12-20",
+   "title": "曾经的天才程序员，如今沦为了不会写代码的废物"
+  },
+  "https://juejin.cn/post/7720228514254929939": {
+   "date": "2026-12-20",
+   "title": "大促库存扣减实战：MySQL + RocketMQ 事务消息，怎么做到不超卖、不丢消息、不怕重复？"
+  },
+  "title:大促库存扣减实战：mysql+rocketmq事务消息，怎么做到不超卖、不丢消息、不怕重复？": {
+   "date": "2026-12-20",
+   "title": "大促库存扣减实战：MySQL + RocketMQ 事务消息，怎么做到不超卖、不丢消息、不怕重复？"
+  },
+  "https://juejin.cn/post/7720174859372019752": {
+   "date": "2026-12-20",
+   "title": "2026 年生产环境 AI 现状"
+  },
+  "title:2026年生产环境ai现状": {
+   "date": "2026-12-20",
+   "title": "2026 年生产环境 AI 现状"
+  },
+  "https://juejin.cn/post/7720072182709846016": {
+   "date": "2026-12-20",
+   "title": "同一个 User 写两遍，TS 为什么不报错？"
+  },
+  "title:同一个user写两遍，ts为什么不报错？": {
+   "date": "2026-12-20",
+   "title": "同一个 User 写两遍，TS 为什么不报错？"
+  },
+  "https://juejin.cn/post/7720607429013454886": {
+   "date": "2026-12-20",
+   "title": "Bun 1.5 发布：TypeScript 能编译成原生程序，启动快 4.7 倍"
+  },
+  "title:bun1.5发布：typescript能编译成原生程序，启动快4.7倍": {
+   "date": "2026-12-20",
+   "title": "Bun 1.5 发布：TypeScript 能编译成原生程序，启动快 4.7 倍"
+  },
+  "https://juejin.cn/post/7720212588693372979": {
+   "date": "2026-12-20",
+   "title": "别再直接导 CSV 了：运营打开全是乱码，我踩了6个坑"
+  },
+  "title:别再直接导csv了：运营打开全是乱码，我踩了6个坑": {
+   "date": "2026-12-20",
+   "title": "别再直接导 CSV 了：运营打开全是乱码，我踩了6个坑"
+  },
+  "https://juejin.cn/post/7720151342279442474": {
+   "date": "2026-12-20",
+   "title": "用天气接口做一个实时天气页面（JS 实战，附完整代码）"
+  },
+  "title:用天气接口做一个实时天气页面（js实战，附完整代码）": {
+   "date": "2026-12-20",
+   "title": "用天气接口做一个实时天气页面（JS 实战，附完整代码）"
   }
  }
 }
