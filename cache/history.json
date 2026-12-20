@@ -89,11 +89,11 @@
    "title": "Qwen/Qwen3.8-27B"
   },
   "https://github.com/ag-ui-protocol/ag-ui": {
-   "date": "2026-11-17",
+   "date": "2026-12-20",
    "title": "ag-ui-protocol/ag-ui"
   },
   "title:ag-ui-protocol/ag-ui": {
-   "date": "2026-11-17",
+   "date": "2026-12-20",
    "title": "ag-ui-protocol/ag-ui"
   },
   "https://github.com/backnotprop/plannotator": {
@@ -229,7 +229,7 @@
    "title": "moonshotai/Kimi-K3.1-Pro"
   },
   "title:moonshotai/kimi-k3.1-pro": {
-   "date": "2026-11-17",
+   "date": "2026-12-20",
    "title": "moonshotai/Kimi-K3.1-Pro"
   },
   "https://www.modelscope.cn/models/qwen/qwen3.8-27b": {
@@ -517,11 +517,11 @@
    "title": "higurashi-ai/Haru-4B"
   },
   "https://huggingface.co/spaces/ast-1320/qwen-2511-plus-flux.2-klein": {
-   "date": "2026-11-17",
+   "date": "2026-12-20",
    "title": "AST-1320/Qwen-2511-Plus-Flux.2-klein"
   },
   "title:ast-1320/qwen-2511-plus-flux.2-klein": {
-   "date": "2026-11-17",
+   "date": "2026-12-20",
    "title": "AST-1320/Qwen-2511-Plus-Flux.2-klein"
   },
   "https://huggingface.co/thinkingmachines/inkling-2-small": {
@@ -3949,11 +3949,11 @@
    "title": "LoopForge：把团队的交付经验变成可执行的工程资产"
   },
   "https://github.com/design-tokens/community-group": {
-   "date": "2026-12-10",
+   "date": "2026-12-20",
    "title": "design-tokens/community-group"
   },
   "title:design-tokens/community-group": {
-   "date": "2026-12-10",
+   "date": "2026-12-20",
    "title": "design-tokens/community-group"
   },
   "https://juejin.cn/post/7711320056622170162": {
@@ -7297,11 +7297,11 @@
    "title": "前端转 Java 全栈：依赖、入口、路由、中间件到底放哪"
   },
   "https://github.com/debpalash/voicestudio": {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "title": "debpalash/VoiceStudio"
   },
   "title:debpalash/voicestudio": {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "title": "debpalash/VoiceStudio"
   },
   "https://github.com/rindig/icm-architect": {
@@ -12195,6 +12195,202 @@
   "title:用天气接口做一个实时天气页面（js实战，附完整代码）": {
    "date": "2026-12-20",
    "title": "用天气接口做一个实时天气页面（JS 实战，附完整代码）"
+  },
+  "https://juejin.cn/post/7720116681595650063": {
+   "date": "2026-12-20",
+   "title": "前端接入多模态大模型：图片压缩、Base64 与接口格式"
+  },
+  "title:前端接入多模态大模型：图片压缩、base64与接口格式": {
+   "date": "2026-12-20",
+   "title": "前端接入多模态大模型：图片压缩、Base64 与接口格式"
+  },
+  "https://github.com/google-research/harness2": {
+   "date": "2026-12-20",
+   "title": "google-research/harness2"
+  },
+  "title:google-research/harness2": {
+   "date": "2026-12-20",
+   "title": "google-research/harness2"
+  },
+  "https://github.com/1jehuang/jcode": {
+   "date": "2026-12-20",
+   "title": "1jehuang/jcode"
+  },
+  "title:1jehuang/jcode": {
+   "date": "2026-12-20",
+   "title": "1jehuang/jcode"
+  },
+  "https://github.com/snailsploit/claude-red": {
+   "date": "2026-12-20",
+   "title": "SnailSploit/Claude-Red"
+  },
+  "title:snailsploit/claude-red": {
+   "date": "2026-12-20",
+   "title": "SnailSploit/Claude-Red"
+  },
+  "https://github.com/openhackai/openhack": {
+   "date": "2026-12-20",
+   "title": "openhackai/OpenHack"
+  },
+  "title:openhackai/openhack": {
+   "date": "2026-12-20",
+   "title": "openhackai/OpenHack"
+  },
+  "https://github.com/zigzagboi1/v14.00-v14.23-research": {
+   "date": "2026-12-20",
+   "title": "ZigZagBoi1/V14.00-v14.23-Research"
+  },
+  "title:zigzagboi1/v14.00-v14.23-research": {
+   "date": "2026-12-20",
+   "title": "ZigZagBoi1/V14.00-v14.23-Research"
+  },
+  "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored": {
+   "date": "2026-12-20",
+   "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+  },
+  "title:openuncensored/deepseek-v4.1-flash-1214-uncensored": {
+   "date": "2026-12-20",
+   "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+  },
+  "https://www.modelscope.cn/models/moonshotai/kimi-k3.1-pro": {
+   "date": "2026-12-20",
+   "title": "moonshotai/Kimi-K3.1-Pro"
+  },
+  "https://www.v2ex.com/t/1266041": {
+   "date": "2026-12-20",
+   "title": "Anthropic 一出事，站里都静悄悄？"
+  },
+  "title:anthropic一出事，站里都静悄悄？": {
+   "date": "2026-12-20",
+   "title": "Anthropic 一出事，站里都静悄悄？"
+  },
+  "https://www.v2ex.com/t/1266006": {
+   "date": "2026-12-20",
+   "title": "现在还有人使用 vim 吗？"
+  },
+  "title:现在还有人使用vim吗？": {
+   "date": "2026-12-20",
+   "title": "现在还有人使用 vim 吗？"
+  },
+  "https://www.v2ex.com/t/1266051": {
+   "date": "2026-12-20",
+   "title": "招商业务换私人号码一直骚扰"
+  },
+  "title:招商业务换私人号码一直骚扰": {
+   "date": "2026-12-20",
+   "title": "招商业务换私人号码一直骚扰"
+  },
+  "https://www.v2ex.com/t/1266069": {
+   "date": "2026-12-20",
+   "title": "Codex 重置之后，GPT-6.3 Astra 被降智了..."
+  },
+  "title:codex重置之后，gpt-6.3astra被降智了...": {
+   "date": "2026-12-20",
+   "title": "Codex 重置之后，GPT-6.3 Astra 被降智了..."
+  },
+  "https://www.v2ex.com/t/1266032": {
+   "date": "2026-12-20",
+   "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍"
+  },
+  "title:为了充分利用geminiultra订阅，做了个工具利用googledrive给电脑扩容30t的磁盘空间，性能极其强悍": {
+   "date": "2026-12-20",
+   "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍"
+  },
+  "https://www.v2ex.com/t/1266033": {
+   "date": "2026-12-20",
+   "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局"
+  },
+  "title:自己做了个浏览器里能联机的搜打撤，想请v友帮忙试两局": {
+   "date": "2026-12-20",
+   "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局"
+  },
+  "https://www.v2ex.com/t/1266075": {
+   "date": "2026-12-20",
+   "title": "做 FDE 精力消耗过大太疲劳怎么缓解？"
+  },
+  "title:做fde精力消耗过大太疲劳怎么缓解？": {
+   "date": "2026-12-20",
+   "title": "做 FDE 精力消耗过大太疲劳怎么缓解？"
+  },
+  "https://www.v2ex.com/t/1266045": {
+   "date": "2026-12-20",
+   "title": "90 年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？"
+  },
+  "title:90年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？": {
+   "date": "2026-12-20",
+   "title": "90 年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？"
+  },
+  "https://juejin.cn/post/7720893394038374441": {
+   "date": "2026-12-20",
+   "title": "如何稳定的用Codex CLI、Claude Code、Antigravity CLI？"
+  },
+  "title:如何稳定的用codexcli、claudecode、antigravitycli？": {
+   "date": "2026-12-20",
+   "title": "如何稳定的用Codex CLI、Claude Code、Antigravity CLI？"
+  },
+  "https://juejin.cn/post/7720539858326650890": {
+   "date": "2026-12-20",
+   "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）"
+  },
+  "title:chatgpt变笨了吗？社区6种「降智」检测法，我整理成了一张表（附糖果题答案）": {
+   "date": "2026-12-20",
+   "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）"
+  },
+  "https://juejin.cn/post/7720476973432733736": {
+   "date": "2026-12-20",
+   "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈"
+  },
+  "title:用gpt6.3astra和three.js做一个3d太阳系，带孩子们逛一圈": {
+   "date": "2026-12-20",
+   "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈"
+  },
+  "https://juejin.cn/post/7720915913462366218": {
+   "date": "2026-12-20",
+   "title": "为什么越来越多人用Orca？"
+  },
+  "title:为什么越来越多人用orca？": {
+   "date": "2026-12-20",
+   "title": "为什么越来越多人用Orca？"
+  },
+  "https://juejin.cn/post/7720174859373494312": {
+   "date": "2026-12-20",
+   "title": "“专业编程显示器”是噱头吗？我把明基RD搬回家用了一周"
+  },
+  "title:“专业编程显示器”是噱头吗？我把明基rd搬回家用了一周": {
+   "date": "2026-12-20",
+   "title": "“专业编程显示器”是噱头吗？我把明基RD搬回家用了一周"
+  },
+  "https://juejin.cn/post/7720087762708234275": {
+   "date": "2026-12-20",
+   "title": "让 Qoder 用上 OpenCode Go：一个 127.0.0.1 上的本机小中继"
+  },
+  "title:让qoder用上opencodego：一个127.0.0.1上的本机小中继": {
+   "date": "2026-12-20",
+   "title": "让 Qoder 用上 OpenCode Go：一个 127.0.0.1 上的本机小中继"
+  },
+  "https://juejin.cn/post/7720503508432453672": {
+   "date": "2026-12-20",
+   "title": "为什么有的程序员一直在做需求，而有的人却主导大型项目？"
+  },
+  "title:为什么有的程序员一直在做需求，而有的人却主导大型项目？": {
+   "date": "2026-12-20",
+   "title": "为什么有的程序员一直在做需求，而有的人却主导大型项目？"
+  },
+  "https://juejin.cn/post/7720188244268548096": {
+   "date": "2026-12-20",
+   "title": "如何搭建智能体成倍放大工作效能？只需七步"
+  },
+  "title:如何搭建智能体成倍放大工作效能？只需七步": {
+   "date": "2026-12-20",
+   "title": "如何搭建智能体成倍放大工作效能？只需七步"
+  },
+  "https://juejin.cn/post/7720166575726559286": {
+   "date": "2026-12-20",
+   "title": "Next.js 总被 AI 抓出空 head？一行配置就能修好"
+  },
+  "title:next.js总被ai抓出空head？一行配置就能修好": {
+   "date": "2026-12-20",
+   "title": "Next.js 总被 AI 抓出空 head？一行配置就能修好"
   }
  }
 }
