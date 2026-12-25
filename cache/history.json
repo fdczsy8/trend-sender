@@ -1101,11 +1101,11 @@
    "title": "sidex15/susfs4ksu-module"
   },
   "https://github.com/poemmisty/cfdata-web": {
-   "date": "2026-12-15",
+   "date": "2026-12-25",
    "title": "PoemMisty/CFData-WEB"
   },
   "title:poemmisty/cfdata-web": {
-   "date": "2026-12-15",
+   "date": "2026-12-25",
    "title": "PoemMisty/CFData-WEB"
   },
   "https://github.com/asatarin/testing-distributed-systems": {
@@ -6497,11 +6497,11 @@
    "title": "andrewyng/openworker"
   },
   "https://github.com/thesysdev/openui": {
-   "date": "2026-12-04",
+   "date": "2026-12-25",
    "title": "thesysdev/openui"
   },
   "title:thesysdev/openui": {
-   "date": "2026-12-04",
+   "date": "2026-12-25",
    "title": "thesysdev/openui"
   },
   "https://huggingface.co/qwen/qwen4-35b-a3b": {
@@ -14031,6 +14031,198 @@
   "title:用codex开发，强烈推荐掌握这7个技巧": {
    "date": "2026-12-25",
    "title": "用 Codex 开发，强烈推荐掌握这 7 个技巧"
+  },
+  "https://github.com/ccch1mneyyy/dsh-go": {
+   "date": "2026-12-25",
+   "title": "ccch1mneyyy/dsh-Go"
+  },
+  "title:ccch1mneyyy/dsh-go": {
+   "date": "2026-12-25",
+   "title": "ccch1mneyyy/dsh-Go"
+  },
+  "https://github.com/ccch1mneyyy/dsh-tui": {
+   "date": "2026-12-25",
+   "title": "ccch1mneyyy/dsh-TUI"
+  },
+  "title:ccch1mneyyy/dsh-tui": {
+   "date": "2026-12-25",
+   "title": "ccch1mneyyy/dsh-TUI"
+  },
+  "https://github.com/0x0funky/agent-sprite-forge": {
+   "date": "2026-12-25",
+   "title": "0x0funky/agent-sprite-forge"
+  },
+  "title:0x0funky/agent-sprite-forge": {
+   "date": "2026-12-25",
+   "title": "0x0funky/agent-sprite-forge"
+  },
+  "https://github.com/gamer92000/echo-dot-assist": {
+   "date": "2026-12-25",
+   "title": "Gamer92000/echo-dot-assist"
+  },
+  "title:gamer92000/echo-dot-assist": {
+   "date": "2026-12-25",
+   "title": "Gamer92000/echo-dot-assist"
+  },
+  "https://github.com/armanlife/arman-vpn-client": {
+   "date": "2026-12-25",
+   "title": "armanlife/arman-vpn-client"
+  },
+  "title:armanlife/arman-vpn-client": {
+   "date": "2026-12-25",
+   "title": "armanlife/arman-vpn-client"
+  },
+  "https://huggingface.co/fermionresearch/neutrino-2": {
+   "date": "2026-12-25",
+   "title": "FermionResearch/Neutrino-2"
+  },
+  "title:fermionresearch/neutrino-2": {
+   "date": "2026-12-25",
+   "title": "FermionResearch/Neutrino-2"
+  },
+  "https://huggingface.co/tencent/hy4.1-flash": {
+   "date": "2026-12-25",
+   "title": "tencent/Hy4.1-flash"
+  },
+  "title:tencent/hy4.1-flash": {
+   "date": "2026-12-25",
+   "title": "tencent/Hy4.1-flash"
+  },
+  "https://www.v2ex.com/t/1267570": {
+   "date": "2026-12-25",
+   "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。"
+  },
+  "title:明年可能真的是软件公司的生死之年了，锻炼身体吧各位。": {
+   "date": "2026-12-25",
+   "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。"
+  },
+  "https://www.v2ex.com/t/1267469": {
+   "date": "2026-12-25",
+   "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?"
+  },
+  "title:你有没有那些之前一个人想做但做不到,现在有了ai实现的东西?": {
+   "date": "2026-12-25",
+   "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?"
+  },
+  "https://huggingface.co/spaces/deepfakeshield/deepfake-detection-image-video-face-liveness": {
+   "date": "2026-12-25",
+   "title": "DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness"
+  },
+  "title:deepfakeshield/deepfake-detection-image-video-face-liveness": {
+   "date": "2026-12-25",
+   "title": "DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness"
+  },
+  "https://www.v2ex.com/t/1267571": {
+   "date": "2026-12-25",
+   "title": "Anthropic 收书、又销毁，到底要干嘛？"
+  },
+  "title:anthropic收书、又销毁，到底要干嘛？": {
+   "date": "2026-12-25",
+   "title": "Anthropic 收书、又销毁，到底要干嘛？"
+  },
+  "https://www.v2ex.com/t/1267534": {
+   "date": "2026-12-25",
+   "title": "被告知评优取消，有点难受"
+  },
+  "title:被告知评优取消，有点难受": {
+   "date": "2026-12-25",
+   "title": "被告知评优取消，有点难受"
+  },
+  "https://www.v2ex.com/t/1267446": {
+   "date": "2026-12-25",
+   "title": "壮男夏天都觉得冷，听劝去测了维生素 D，才 11 点多"
+  },
+  "title:壮男夏天都觉得冷，听劝去测了维生素d，才11点多": {
+   "date": "2026-12-25",
+   "title": "壮男夏天都觉得冷，听劝去测了维生素 D，才 11 点多"
+  },
+  "https://juejin.cn/post/7722741374046846991": {
+   "date": "2026-12-25",
+   "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？"
+  },
+  "title:flutterscene0.25，惊艳你的3d世界观！ai时代，为什么还要用flutter？": {
+   "date": "2026-12-25",
+   "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？"
+  },
+  "https://juejin.cn/post/7722340985146228799": {
+   "date": "2026-12-25",
+   "title": "别在每个组件里 `new WebSocket` 了：多标签页共享连接、断线重连、消息不丢的完整方案"
+  },
+  "title:别在每个组件里`newwebsocket`了：多标签页共享连接、断线重连、消息不丢的完整方案": {
+   "date": "2026-12-25",
+   "title": "别在每个组件里 `new WebSocket` 了：多标签页共享连接、断线重连、消息不丢的完整方案"
+  },
+  "https://juejin.cn/post/7722687608858116134": {
+   "date": "2026-12-25",
+   "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？"
+  },
+  "title:基于openviking搭建的ai同事都可以做什么？": {
+   "date": "2026-12-25",
+   "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？"
+  },
+  "https://juejin.cn/post/7722413897471803401": {
+   "date": "2026-12-25",
+   "title": "模型内卷、MITNC 与 Kimi 3.2 Flash：说三件事"
+  },
+  "title:模型内卷、mitnc与kimi3.2flash：说三件事": {
+   "date": "2026-12-25",
+   "title": "模型内卷、MITNC 与 Kimi 3.2 Flash：说三件事"
+  },
+  "https://juejin.cn/post/7722041049229344819": {
+   "date": "2026-12-25",
+   "title": "追热点总慢半拍？我用GPT6.3重构了内容工作台"
+  },
+  "title:追热点总慢半拍？我用gpt6.3重构了内容工作台": {
+   "date": "2026-12-25",
+   "title": "追热点总慢半拍？我用GPT6.3重构了内容工作台"
+  },
+  "https://juejin.cn/post/7722774343709769754": {
+   "date": "2026-12-25",
+   "title": "Rstest 1.0 发布：用 Rspack 加速测试"
+  },
+  "title:rstest1.0发布：用rspack加速测试": {
+   "date": "2026-12-25",
+   "title": "Rstest 1.0 发布：用 Rspack 加速测试"
+  },
+  "https://juejin.cn/post/7722320860983525427": {
+   "date": "2026-12-25",
+   "title": "TinyPro 2.0 正式发布：Vue 3 现代工具链、WebMCP 与双后端全面就绪"
+  },
+  "title:tinypro2.0正式发布：vue3现代工具链、webmcp与双后端全面就绪": {
+   "date": "2026-12-25",
+   "title": "TinyPro 2.0 正式发布：Vue 3 现代工具链、WebMCP 与双后端全面就绪"
+  },
+  "https://juejin.cn/post/7722034380209995830": {
+   "date": "2026-12-25",
+   "title": "模型 4.3MB，运行时 11MB：浏览器推理的四笔账"
+  },
+  "title:模型4.3mb，运行时11mb：浏览器推理的四笔账": {
+   "date": "2026-12-25",
+   "title": "模型 4.3MB，运行时 11MB：浏览器推理的四笔账"
+  },
+  "https://juejin.cn/post/7722026694421790758": {
+   "date": "2026-12-25",
+   "title": "AI 写代码越来越快，为什么我们依然很忙？"
+  },
+  "title:ai写代码越来越快，为什么我们依然很忙？": {
+   "date": "2026-12-25",
+   "title": "AI 写代码越来越快，为什么我们依然很忙？"
+  },
+  "https://juejin.cn/post/7721987399619756059": {
+   "date": "2026-12-25",
+   "title": "我是如何管理家里 3.8 万张图片的"
+  },
+  "title:我是如何管理家里3.8万张图片的": {
+   "date": "2026-12-25",
+   "title": "我是如何管理家里 3.8 万张图片的"
+  },
+  "https://juejin.cn/post/7722767952168484900": {
+   "date": "2026-12-25",
+   "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%"
+  },
+  "title:几十个mcp工具把上下文吃掉一大截,我写了个工具路由器只留6个,召回96%": {
+   "date": "2026-12-25",
+   "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%"
   }
  }
 }
