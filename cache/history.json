@@ -229,7 +229,7 @@
    "title": "moonshotai/Kimi-K3.1-Pro"
   },
   "title:moonshotai/kimi-k3.1-pro": {
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "title": "moonshotai/Kimi-K3.1-Pro"
   },
   "https://www.modelscope.cn/models/qwen/qwen3.8-27b": {
@@ -3949,11 +3949,11 @@
    "title": "LoopForge：把团队的交付经验变成可执行的工程资产"
   },
   "https://github.com/design-tokens/community-group": {
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "title": "design-tokens/community-group"
   },
   "title:design-tokens/community-group": {
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "title": "design-tokens/community-group"
   },
   "https://juejin.cn/post/7711320056622170162": {
@@ -12253,7 +12253,7 @@
    "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
   },
   "https://www.modelscope.cn/models/moonshotai/kimi-k3.1-pro": {
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "title": "moonshotai/Kimi-K3.1-Pro"
   },
   "https://www.v2ex.com/t/1266041": {
@@ -14583,6 +14583,134 @@
   "title:技术总结|十分钟了解agent驱动软件工程的20种模式": {
    "date": "2026-12-26",
    "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式"
+  },
+  "https://www.v2ex.com/t/1267861": {
+   "date": "2026-12-27",
+   "title": "0.006 一张的 gpt-image 生图大家需要吗"
+  },
+  "title:0.006一张的gpt-image生图大家需要吗": {
+   "date": "2026-12-27",
+   "title": "0.006 一张的 gpt-image 生图大家需要吗"
+  },
+  "https://www.v2ex.com/t/1267866": {
+   "date": "2026-12-27",
+   "title": "deepseek harness 越开发问题越多"
+  },
+  "title:deepseekharness越开发问题越多": {
+   "date": "2026-12-27",
+   "title": "deepseek harness 越开发问题越多"
+  },
+  "https://www.v2ex.com/t/1267887": {
+   "date": "2026-12-27",
+   "title": "谁再说中国没有纳税人概念的就跟他急"
+  },
+  "title:谁再说中国没有纳税人概念的就跟他急": {
+   "date": "2026-12-27",
+   "title": "谁再说中国没有纳税人概念的就跟他急"
+  },
+  "https://www.v2ex.com/t/1267780": {
+   "date": "2026-12-27",
+   "title": "部署在 cloudflare 上的网站国内不翻墙几乎无法打开，有啥解决办法吗？"
+  },
+  "title:部署在cloudflare上的网站国内不翻墙几乎无法打开，有啥解决办法吗？": {
+   "date": "2026-12-27",
+   "title": "部署在 cloudflare 上的网站国内不翻墙几乎无法打开，有啥解决办法吗？"
+  },
+  "https://www.v2ex.com/t/1267775": {
+   "date": "2026-12-27",
+   "title": "有没有比官网便宜一些的正规大厂中转推荐？"
+  },
+  "title:有没有比官网便宜一些的正规大厂中转推荐？": {
+   "date": "2026-12-27",
+   "title": "有没有比官网便宜一些的正规大厂中转推荐？"
+  },
+  "https://www.v2ex.com/t/1267889": {
+   "date": "2026-12-27",
+   "title": "Tibo，gpt 明天还能再来一次重置吗"
+  },
+  "title:tibo，gpt明天还能再来一次重置吗": {
+   "date": "2026-12-27",
+   "title": "Tibo，gpt 明天还能再来一次重置吗"
+  },
+  "https://gitee.com/li_yu_jiang/pocketenv": {
+   "date": "2026-12-27",
+   "title": "羡民Coding/PocketEnv"
+  },
+  "title:羡民coding/pocketenv": {
+   "date": "2026-12-27",
+   "title": "羡民Coding/PocketEnv"
+  },
+  "https://juejin.cn/post/7722686769472487439": {
+   "date": "2026-12-27",
+   "title": "数据故事——从一个skill开始"
+  },
+  "title:数据故事——从一个skill开始": {
+   "date": "2026-12-27",
+   "title": "数据故事——从一个skill开始"
+  },
+  "https://juejin.cn/post/7722734622571905058": {
+   "date": "2026-12-27",
+   "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面"
+  },
+  "title:不接模型，我把nvidia开源的computer-useagent跑通了：它的安全控制全在模型外面": {
+   "date": "2026-12-27",
+   "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面"
+  },
+  "https://juejin.cn/post/7722669645437698082": {
+   "date": "2026-12-27",
+   "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难"
+  },
+  "title:零代码搭ai客服！dify本地知识库+5步工作流，rag没那么难": {
+   "date": "2026-12-27",
+   "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难"
+  },
+  "https://juejin.cn/post/7722698241351893033": {
+   "date": "2026-12-27",
+   "title": "让 Codex 推代码、写接口文档，真用了 2 亿 Token？"
+  },
+  "title:让codex推代码、写接口文档，真用了2亿token？": {
+   "date": "2026-12-27",
+   "title": "让 Codex 推代码、写接口文档，真用了 2 亿 Token？"
+  },
+  "https://juejin.cn/post/7722800244233240576": {
+   "date": "2026-12-27",
+   "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）"
+  },
+  "title:claudecode作者一年前后的12条变化：哪些习惯他自己都不用了？（附实测）": {
+   "date": "2026-12-27",
+   "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）"
+  },
+  "https://juejin.cn/post/7722741374047502351": {
+   "date": "2026-12-27",
+   "title": "Canvas 命中检测：几何计算、isPointInPath 与颜色拾取 3 种方案对比"
+  },
+  "title:canvas命中检测：几何计算、ispointinpath与颜色拾取3种方案对比": {
+   "date": "2026-12-27",
+   "title": "Canvas 命中检测：几何计算、isPointInPath 与颜色拾取 3 种方案对比"
+  },
+  "https://juejin.cn/post/7722734622572003362": {
+   "date": "2026-12-27",
+   "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测"
+  },
+  "title:claude5.6的json输出不再保证合法，坏了照收你的钱：4处必查，附一段今天就能跑的自测": {
+   "date": "2026-12-27",
+   "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测"
+  },
+  "https://juejin.cn/post/7722509086143103026": {
+   "date": "2026-12-27",
+   "title": "OpenAI 让 17 个 AI Agent 优化 GPU 软件，它们却办了一场集体婚礼"
+  },
+  "title:openai让17个aiagent优化gpu软件，它们却办了一场集体婚礼": {
+   "date": "2026-12-27",
+   "title": "OpenAI 让 17 个 AI Agent 优化 GPU 软件，它们却办了一场集体婚礼"
+  },
+  "https://juejin.cn/post/7723059665290969107": {
+   "date": "2026-12-27",
+   "title": "把 2 小时压到 20 分钟，客户却一天也没快：企业工作流的 AI 重设计"
+  },
+  "title:把2小时压到20分钟，客户却一天也没快：企业工作流的ai重设计": {
+   "date": "2026-12-27",
+   "title": "把 2 小时压到 20 分钟，客户却一天也没快：企业工作流的 AI 重设计"
   }
  }
 }
