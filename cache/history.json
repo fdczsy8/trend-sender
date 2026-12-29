@@ -6449,11 +6449,11 @@
    "title": "前端设计模式：工厂模式（Factory Pattern）应用场景与实现"
   },
   "https://github.com/mattpocock/skills": {
-   "date": "2026-12-15",
+   "date": "2026-12-29",
    "title": "mattpocock/skills"
   },
   "title:mattpocock/skills": {
-   "date": "2026-12-15",
+   "date": "2026-12-29",
    "title": "mattpocock/skills"
   },
   "https://github.com/tauricresearch/tradingagents": {
@@ -8641,11 +8641,11 @@
    "title": "本地死活复现不了的线上 Bug，让我扒开了前端监控的底裤"
   },
   "https://github.com/nousresearch/hermes-agent": {
-   "date": "2026-12-10",
+   "date": "2026-12-29",
    "title": "NousResearch/hermes-agent"
   },
   "title:nousresearch/hermes-agent": {
-   "date": "2026-12-10",
+   "date": "2026-12-29",
    "title": "NousResearch/hermes-agent"
   },
   "https://github.com/koala73/worldmonitor": {
@@ -15507,6 +15507,102 @@
   "title:java虚拟线程实战：真正改变的不是速度，而是高并发的写法与容量边界": {
    "date": "2026-12-29",
    "title": "Java 虚拟线程实战：真正改变的不是速度，而是高并发的写法与容量边界"
+  },
+  "https://github.com/gripamongfreeze/valorant-menu": {
+   "date": "2026-12-29",
+   "title": "Gripamongfreeze/Valorant-Menu"
+  },
+  "title:gripamongfreeze/valorant-menu": {
+   "date": "2026-12-29",
+   "title": "Gripamongfreeze/Valorant-Menu"
+  },
+  "https://github.com/pbakaus/impeccable": {
+   "date": "2026-12-29",
+   "title": "pbakaus/impeccable"
+  },
+  "title:pbakaus/impeccable": {
+   "date": "2026-12-29",
+   "title": "pbakaus/impeccable"
+  },
+  "https://github.com/infiniflow/ragflow": {
+   "date": "2026-12-29",
+   "title": "infiniflow/ragflow"
+  },
+  "title:infiniflow/ragflow": {
+   "date": "2026-12-29",
+   "title": "infiniflow/ragflow"
+  },
+  "https://github.com/shinyobjectz/raea": {
+   "date": "2026-12-29",
+   "title": "shinyobjectz/raea"
+  },
+  "title:shinyobjectz/raea": {
+   "date": "2026-12-29",
+   "title": "shinyobjectz/raea"
+  },
+  "https://huggingface.co/spaces/viggle/qwen-image-2.1-viggle-turbo": {
+   "date": "2026-12-29",
+   "title": "Viggle/Qwen-Image-2.1-viggle-turbo"
+  },
+  "title:viggle/qwen-image-2.1-viggle-turbo": {
+   "date": "2026-12-29",
+   "title": "Viggle/Qwen-Image-2.1-viggle-turbo"
+  },
+  "https://huggingface.co/ista-daslab/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf": {
+   "date": "2026-12-29",
+   "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
+  },
+  "title:ista-daslab/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf": {
+   "date": "2026-12-29",
+   "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
+  },
+  "https://www.v2ex.com/t/1268435": {
+   "date": "2026-12-29",
+   "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License"
+  },
+  "title:花了半年做了个浏览器本地编辑pdf的工具，送20个终身license": {
+   "date": "2026-12-29",
+   "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License"
+  },
+  "https://www.v2ex.com/t/1268535": {
+   "date": "2026-12-29",
+   "title": "夫妻异地，过年回哪里过年"
+  },
+  "title:夫妻异地，过年回哪里过年": {
+   "date": "2026-12-29",
+   "title": "夫妻异地，过年回哪里过年"
+  },
+  "https://www.v2ex.com/t/1268382": {
+   "date": "2026-12-29",
+   "title": "大家有没有好看的电视剧推荐，最近或者以前，只要经典的都行"
+  },
+  "title:大家有没有好看的电视剧推荐，最近或者以前，只要经典的都行": {
+   "date": "2026-12-29",
+   "title": "大家有没有好看的电视剧推荐，最近或者以前，只要经典的都行"
+  },
+  "https://juejin.cn/post/7724533532148727851": {
+   "date": "2026-12-29",
+   "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了"
+  },
+  "title:我用ai写了个微信小游戏，做了66关，已经上架了": {
+   "date": "2026-12-29",
+   "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了"
+  },
+  "https://juejin.cn/post/7724186505237758015": {
+   "date": "2026-12-29",
+   "title": "MoonBit 版 markitdown 比微软版快 39 倍"
+  },
+  "title:moonbit版markitdown比微软版快39倍": {
+   "date": "2026-12-29",
+   "title": "MoonBit 版 markitdown 比微软版快 39 倍"
+  },
+  "https://juejin.cn/post/7724356810828562468": {
+   "date": "2026-12-29",
+   "title": "无人机在楼顶起飞的那 8.5 秒，我调了三周：高德 JSAPI 2.0 + Three.js 三维航线模拟复盘"
+  },
+  "title:无人机在楼顶起飞的那8.5秒，我调了三周：高德jsapi2.0+three.js三维航线模拟复盘": {
+   "date": "2026-12-29",
+   "title": "无人机在楼顶起飞的那 8.5 秒，我调了三周：高德 JSAPI 2.0 + Three.js 三维航线模拟复盘"
   }
  }
 }
